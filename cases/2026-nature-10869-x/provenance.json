@@ -1,0 +1,21 @@
+{
+  "case_id": "2026-nature-10869-x",
+  "doi": "10.1038/s41586-026-10869-x",
+  "title": "Perovskite–organic tandem solar cells with a photo-transformable stabilizer",
+  "journal": "Nature",
+  "pub_date": "2026-07-13",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Nature Publisher Source Data (Springer Nature ESM)",
+  "repository_url": "https://www.nature.com/articles/s41586-026-10869-x",
+  "files": [
+    {
+      "filename": "41586_2026_10869_MOESM6_ESM.xlsx",
+      "sha256": "ebf8386e5a269c0bc4184ed78d306b5ebeb475c45736e1c884756653def045ac",
+      "bytes": 93358,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10869-x/MediaObjects/41586_2026_10869_MOESM6_ESM.xlsx",
+      "license": "Springer Nature Terms of Use (published Source Data)"
+    }
+  ]
+}

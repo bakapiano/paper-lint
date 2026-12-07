@@ -1,0 +1,28 @@
+{
+  "case_id": "2026-cell-2026-08-050",
+  "doi": "10.1016/j.cell.2026.08.050",
+  "title": "Microbial signaling coordinates group oviposition and predator defense in migratory locusts",
+  "journal": "Cell",
+  "pub_date": "2026-09",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Cell / Elsevier Supplemental Data (S0092-8674(26)01061-5)",
+  "repository_url": "https://doi.org/10.1016/j.cell.2026.08.050",
+  "files": [
+    {
+      "filename": "1-s2.0-S0092867426010615-mmc3.xlsx",
+      "sha256": "08c82b05bac2ec68640904e79ab6055e10586802004de5f1ead83827d45476df",
+      "bytes": 433631,
+      "source_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867426010615-mmc3.xlsx",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "filename": "1-s2.0-S0092867426010615-mmc4.xlsx",
+      "sha256": "59bd952cd1bb5966d6d22f09075443c1fccb7de264d9cc46724d414ed841ec76",
+      "bytes": 19897,
+      "source_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867426010615-mmc4.xlsx",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

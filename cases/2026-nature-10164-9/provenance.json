@@ -1,0 +1,46 @@
+{
+  "case_id": "2026-nature-10164-9",
+  "doi": "10.1038/s41586-026-10164-9",
+  "title": "Echinoderm stereom gradient structures enable mechanoelectrical perception",
+  "journal": "Nature",
+  "pub_date": "2026-02-25",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Nature (Springer Nature Electronic Supplementary Material)",
+  "repository_url": "https://www.nature.com/articles/s41586-026-10164-9",
+  "files": [
+    {
+      "filename": "41586_2026_10164_MOESM11_ESM.xlsx",
+      "label": "Source Data Fig. 1",
+      "sha256": "fb405a5ee3c31289e144ff399cae4071f332eb79b845a7c0549dd25d4358b68c",
+      "bytes": 185313,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10164-9/MediaObjects/41586_2026_10164_MOESM11_ESM.xlsx",
+      "license": "Publisher-hosted Source Data (Springer Nature)"
+    },
+    {
+      "filename": "41586_2026_10164_MOESM12_ESM.xlsx",
+      "label": "Source Data Fig. 2",
+      "sha256": "a1b868336d5a49453a24f320956143543fdad8427bb784570386df968222c11a",
+      "bytes": 11520,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10164-9/MediaObjects/41586_2026_10164_MOESM12_ESM.xlsx",
+      "license": "Publisher-hosted Source Data (Springer Nature)"
+    },
+    {
+      "filename": "41586_2026_10164_MOESM13_ESM.xlsx",
+      "label": "Source Data Fig. 3",
+      "sha256": "f599872232ccc3a1b1b998c71459691c037902265c06f9c27473c058447f3ce9",
+      "bytes": 328759,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10164-9/MediaObjects/41586_2026_10164_MOESM13_ESM.xlsx",
+      "license": "Publisher-hosted Source Data (Springer Nature)"
+    },
+    {
+      "filename": "41586_2026_10164_MOESM14_ESM.xlsx",
+      "label": "Source Data Fig. 4",
+      "sha256": "4c222a9a1b8996cbba869df329dc8bbc91e179bea1a12f09c3b7948829ca5a46",
+      "bytes": 14780,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10164-9/MediaObjects/41586_2026_10164_MOESM14_ESM.xlsx",
+      "license": "Publisher-hosted Source Data (Springer Nature)"
+    }
+  ]
+}

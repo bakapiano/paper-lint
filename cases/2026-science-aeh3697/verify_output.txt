@@ -1,0 +1,105 @@
+============================================================================
+DATASET PROVENANCE & WORKBOOK INVENTORY
+============================================================================
+DOI      : 10.1126/science.aeh3697
+Source   : Zenodo (10.5281/zenodo.20725435)
+Filename : data.xlsx
+Bytes    : 720346
+SHA-256  : c9e6dddd2d25d4ed3e73977fe4be731c8413a69a13cf0b939c7012c20135ad14
+  Sheet 'Fig. 1': state=visible, max_row=1026, max_col=21, raw_cells=19362, formulas=0
+  Sheet 'Fig. 2': state=visible, max_row=403, max_col=81, raw_cells=27779, formulas=0
+  Sheet 'Fig. 3': state=visible, max_row=579, max_col=38, raw_cells=8436, formulas=0
+  Sheet 'Fig. 4': state=visible, max_row=1003, max_col=17, raw_cells=3453, formulas=0
+  Sheet 'SI': state=visible, max_row=2050, max_col=91, raw_cells=35200, formulas=0
+Total formulas across all 5 worksheets: 0
+
+============================================================================
+OBSERVATION 1: Fig. 2!F3:H203 (Fig. 2D) vs SI!BD3:BF203 (S10)
+============================================================================
+Headers Fig. 2 (F1:H2): F1='Fig. 2D', F2='Voltage(V)', G2='current (A)', H2='current (A)'
+Headers SI (AT1, BD2:BF2): AT1='S10', BD2='Voltage (V）', BE2='current (A)', BF2='current (A)'
+Row count (V = -1.00 to +1.00 V): 201 rows | max |F - BD| = 0.000e+00
+OFF branch (SI!BE / Fig. 2!G): exact 10.0x on 201/201 rows (Fig. 2!G = 0.1 * SI!BE; max rel err = 1.776e-16)
+ON  branch (Fig. 2!H / SI!BF): exact 5.0x on 190/201 rows; round_6sig_half_up(5 * SI!BF) == Fig. 2!H on 201/201 rows
+  Reverse check round_6sig_half_up(0.2 * Fig. 2!H) == SI!BF: 190/201 rows
+ON/OFF ratio (n=200 non-zero V): median SI S10=6.6610e+04, Fig. 2D=3.3305e+06
+ON/OFF ratio at V=+0.50 V (R153): SI S10=3.7380e+05, Fig. 2D=1.8690e+07 (factor=50.00x)
+ON/OFF ratio at V=+1.00 V (R203): SI S10=5.2594e+04, Fig. 2D=2.6297e+06 (factor=50.00x)
+ON/OFF ratio max (n=200 non-zero V): SI S10=1.0182e+07, Fig. 2D=5.0908e+08
+ON/OFF ratio factor (Fig. 2D / SI S10): min=50.000000, max=50.000217
+
+Representative raw OOXML <v> rows (Fig. 2!F:H vs SI!BD:BF):
+  R  3 (V=-1): SI!BE=1.6604799999999999E-10 | Fig.2!G=1.6604800000000001E-11 | SI!BF=2.5749000000000001E-6 | Fig.2!H=1.28745E-5
+  R 85 (V=-0.18): SI!BE=1.1399999999999999E-13 | Fig.2!G=1.1400000000000001E-14 | SI!BF=7.8926300000000004E-8 | Fig.2!H=3.9463199999999998E-7
+  R103 (V=0): SI!BE=6.0399999999999995E-13 | Fig.2!G=6.04E-14 | SI!BF=2.8599999999999999E-12 | Fig.2!H=1.43E-11
+  R153 (V=0.5): SI!BE=3.6719999999999997E-12 | Fig.2!G=3.6719999999999999E-13 | SI!BF=1.3726E-6 | Fig.2!H=6.8630000000000002E-6
+  R203 (V=1): SI!BE=1.7033200000000001E-10 | Fig.2!G=1.7033200000000001E-11 | SI!BF=8.9584000000000005E-6 | Fig.2!H=4.4792000000000001E-5
+
+All 11 half-up 6-sig-fig rounding rows (5 * SI!BF -> Fig. 2!H):
+  R 85 (V=-0.18): SI!BF=7.8926300000000004E-8 | 5*BF=3.9463150E-7 | Fig.2!H=3.9463199999999998E-7
+  R 86 (V=-0.17): SI!BF=6.4754100000000004E-8 | 5*BF=3.2377050E-7 | Fig.2!H=3.2377100000000002E-7
+  R 87 (V=-0.16): SI!BF=5.8853100000000003E-8 | 5*BF=2.9426550E-7 | Fig.2!H=2.94266E-7
+  R 89 (V=-0.14000000000000001): SI!BF=4.1611500000000002E-8 | 5*BF=2.0805750E-7 | Fig.2!H=2.08058E-7
+  R 91 (V=-0.12): SI!BF=3.1455099999999998E-8 | 5*BF=1.5727550E-7 | Fig.2!H=1.5727600000000001E-7
+  R120 (V=0.17): SI!BF=2.3093500000000001E-8 | 5*BF=1.1546750E-7 | Fig.2!H=1.15468E-7
+  R122 (V=0.19): SI!BF=3.6176300000000002E-8 | 5*BF=1.8088150E-7 | Fig.2!H=1.8088199999999999E-7
+  R123 (V=0.2): SI!BF=4.0790100000000002E-8 | 5*BF=2.0395050E-7 | Fig.2!H=2.03951E-7
+  R125 (V=0.22): SI!BF=5.8255299999999998E-8 | 5*BF=2.9127650E-7 | Fig.2!H=2.9127700000000002E-7
+  R126 (V=0.23): SI!BF=7.02361E-8 | 5*BF=3.5118050E-7 | Fig.2!H=3.5118100000000003E-7
+  R128 (V=0.25): SI!BF=9.8024900000000001E-8 | 5*BF=4.9012450E-7 | Fig.2!H=4.9012500000000003E-7
+
+============================================================================
+OBSERVATION 2: Fig. 2!J3:K50 (Fig. 2E) vs SI!BH3:BI45 (S10)
+============================================================================
+Headers Fig. 2 (J1:K2): J1='Fig. 2E', J2='Voltage(V)', K2='current (A)'
+Headers SI (BH2:BI2): BH2='Voltage (V）', BI2='current (A)'
+Point counts: Fig. 2!J3:K50 = 48 rows (max V = 7 V); SI!BH3:BI45 = 43 rows (max V = 6 V)
+Forward OFF branch (V=-5..4 V, R3:R20): SI!BI / Fig. 2!K == 10.0x exact on 18/18 rows
+Final return OFF point (V=-5 V, Fig. 2!K50 vs SI!BI45): SI!BI / Fig. 2!K = 10x
+Voltage-aligned return ON/reset branch (V=5.5..-4.5 V, Fig. 2!J30:K49 vs SI!BH25:BI44, n=20):
+  Fig. 2!K / SI!BI == 8.0x exact on 14/20 rows; max rel err from 8.0 = 4.797e-06
+Total piecewise-scaled points: 39/43 points of SI!BH3:BI45 (19 at 0.1x, 20 at 8.0x)
+Median ON/OFF ratio (ON V=5.5..-3.5 V vs OFF V=-5..4 V): SI S10=6.8656e+04, Fig. 2E=5.4925e+06 (factor=79.9998)
+
+Representative raw OOXML <v> rows (Fig. 2!J:K vs SI!BH:BI):
+  [Forward OFF ] Fig.2 R 3 (V=  -5) K=2.3546000000000001E-12 | SI R 3 (V=  -5) BI=2.3546E-11 | K/BI=0.100000
+  [Forward OFF ] Fig.2 R10 (V=-1.5) K=2.65521E-12 | SI R10 (V=-1.5) BI=2.6552099999999999E-11 | K/BI=0.100000
+  [Forward OFF ] Fig.2 R20 (V=   4) K=1.9899999999999998E-12 | SI R20 (V=   4) BI=1.99E-11 | K/BI=0.100000
+  [Return ON   ] Fig.2 R30 (V= 5.5) K=1.15464E-5 | SI R25 (V= 5.5) BI=1.4433E-6 | K/BI=8.000000
+  [Return ON   ] Fig.2 R32 (V= 4.5) K=9.1589400000000008E-6 | SI R27 (V= 4.5) BI=1.1448700000000001E-6 | K/BI=7.999983
+  [Return ON   ] Fig.2 R40 (V= 0.5) K=1.41145E-5 | SI R35 (V= 0.5) BI=1.7643100000000001E-6 | K/BI=8.000011
+  [Return reset] Fig.2 R49 (V=-4.5) K=2.90753E-8 | SI R44 (V=-4.5) BI=3.6344100000000001E-9 | K/BI=8.000006
+  [Final OFF   ] Fig.2 R50 (V=  -5) K=2.3546000000000001E-12 | SI R45 (V=  -5) BI=2.3546E-11 | K/BI=0.100000
+
+============================================================================
+OBSERVATION 3: SI!BK3:BP404 (S11) Tail-Block Repetitions in BN, BO, BP
+============================================================================
+Header SI!BK1='S11', BK2='Voltage (V）', BL2='current (A)'
+  SI!BL: top R3:R12==R13:R22 ( 0/10 raw <v> exact, max|diff|=4.526e-08) | bot R383:R393==R394:R404 ( 0/11 raw <v> exact, max|diff|=6.888e-08)
+  SI!BM: top R3:R12==R13:R22 ( 0/10 raw <v> exact, max|diff|=4.131e-08) | bot R383:R393==R394:R404 ( 0/11 raw <v> exact, max|diff|=1.613e-07)
+  SI!BN: top R3:R12==R13:R22 (10/10 raw <v> exact, max|diff|=0.000e+00) | bot R383:R393==R394:R404 (11/11 raw <v> exact, max|diff|=0.000e+00)
+  SI!BO: top R3:R12==R13:R22 (10/10 raw <v> exact, max|diff|=0.000e+00) | bot R383:R393==R394:R404 (11/11 raw <v> exact, max|diff|=0.000e+00)
+  SI!BP: top R3:R12==R13:R22 (10/10 raw <v> exact, max|diff|=0.000e+00) | bot R383:R393==R394:R404 (11/11 raw <v> exact, max|diff|=0.000e+00)
+Total verbatim repeated cells across BN, BO, BP: 30 (top) + 33 (bottom) = 63 cells (max |diff| = 0.000e+00)
+
+Representative raw OOXML <v> rows (SI!BK, BN, BO, BP):
+  R  3 (V=-5): BN=1.2270899999999999E-7 | BO=7.5855899999999996E-8 | BP=7.5092899999999994E-9
+  R  4 (V=-4.95): BN=1.3885300000000001E-7 | BO=4.73946E-8 | BP=6.9818199999999998E-9
+  R  5 (V=-4.9000000000000004): BN=1.15934E-7 | BO=4.0663099999999997E-8 | BP=5.57837E-9
+  R 13 (V=-4.5): BN=1.2270899999999999E-7 | BO=7.5855899999999996E-8 | BP=7.5092899999999994E-9
+  R 14 (V=-4.45): BN=1.3885300000000001E-7 | BO=4.73946E-8 | BP=6.9818199999999998E-9
+  R 15 (V=-4.4000000000000004): BN=1.15934E-7 | BO=4.0663099999999997E-8 | BP=5.57837E-9
+  R383 (V=-3.95): BN=3.1522399999999999E-7 | BO=1.1395800000000001E-8 | BP=3.3263800000000002E-8
+  R384 (V=-4): BN=8.6723500000000002E-8 | BO=1.45624E-8 | BP=3.2498999999999999E-8
+  R394 (V=-4.5): BN=3.1522399999999999E-7 | BO=1.1395800000000001E-8 | BP=3.3263800000000002E-8
+  R395 (V=-4.55): BN=8.6723500000000002E-8 | BO=1.45624E-8 | BP=3.2498999999999999E-8
+
+============================================================================
+OBSERVATION 4: Localized Tabular Assembly Discrepancies
+============================================================================
+4a) SI!H3:H1026 (header='Intensity') == Fig. 1!A3:A1026 (header='Raman shift (cm-1)'): 1024/1024 exact
+    SI!I3:I1026 (header='Raman shift (cm-1)') == Fig. 1!E3:E1026 (header='Intensity'): 1020/1020 numeric exact (+ 4 '--' markers)
+4b) SI!AR204:AR228 == SI!AR179:AR203 (25 rows, max|diff|=0.000e+00) with blank X-axis SI!AQ204:AQ228=True
+4c) Fig. 2!N385:N403 (Fig. 2G Curve 1, V=-4.1..-5.0 V, 19 consecutive rows): unique raw <v> values = ['3.0599999999999998E-10']
+
+ALL VERIFICATION CHECKS PASSED (exit 0).

@@ -1,0 +1,38 @@
+{
+  "case_id": "2026-science-adz2894",
+  "doi": "10.1126/science.adz2894",
+  "title": "Flexible, abstract rhythm perception in bumble bees",
+  "journal": "Science",
+  "pub_date": "2026-04-02",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Dryad (doi:10.5061/dryad.b8gtht7qt)",
+  "repository_url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.b8gtht7qt",
+  "files": [
+    {
+      "filename": "Data_S1_2.csv",
+      "archive_member": "Data_S1.csv",
+      "sha256": "b694486b64b9b12542f0c18db437e70bbe46960ec92bd99a25d6c1440ed62b0c",
+      "bytes": 10229,
+      "source_url": "https://datadryad.org/api/v2/versions/431832/download",
+      "license": "CC0-1.0"
+    },
+    {
+      "filename": "Data_S2.csv",
+      "archive_member": "Data_S2.csv",
+      "sha256": "144a50065e2728f494367ca1d56c91babbc3ace259e757b933394837b1cbca42",
+      "bytes": 68874,
+      "source_url": "https://datadryad.org/api/v2/versions/431832/download",
+      "license": "CC0-1.0"
+    },
+    {
+      "filename": "Data_S3.csv",
+      "archive_member": "Data_S3.csv",
+      "sha256": "7053b012ae3947e7e2d3e7154e5e24c552e028243b7da5c3726ca004ed440ce6",
+      "bytes": 7129,
+      "source_url": "https://datadryad.org/api/v2/versions/431832/download",
+      "license": "CC0-1.0"
+    }
+  ]
+}

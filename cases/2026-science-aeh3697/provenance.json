@@ -1,0 +1,21 @@
+{
+  "case_id": "2026-science-aeh3697",
+  "doi": "10.1126/science.aeh3697",
+  "title": "Giant tunneling electroresistance in sliding ferroelectrics",
+  "journal": "Science",
+  "pub_date": "2026-09-10",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Zenodo (doi:10.5281/zenodo.20725435)",
+  "repository_url": "https://zenodo.org/records/20725435",
+  "files": [
+    {
+      "filename": "data.xlsx",
+      "sha256": "c9e6dddd2d25d4ed3e73977fe4be731c8413a69a13cf0b939c7012c20135ad14",
+      "bytes": 720346,
+      "source_url": "https://zenodo.org/api/records/20725435/files/data.xlsx/content",
+      "license": "See Zenodo record"
+    }
+  ]
+}

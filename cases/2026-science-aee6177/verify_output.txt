@@ -1,0 +1,143 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK DIMENSIONS
+====================================================================================
+Article DOI : 10.1126/science.aee6177
+Zenodo DOI  : 10.5281/zenodo.18358465
+
+File name   : behavior data-rats.xlsx
+File size   : 30537 bytes
+SHA-256     : effc57ca652bc054c425cb82bbf2fb754f6baa85512e8f4e2f1f2b021fb6e4f4
+Sheets      : 15 (formulas=0)
+  - 'Sham-CCI-vonFrey': state=visible, max_row=27, max_column=3, raw_cells=48, formulas=0
+  - 'Sham-CCI-LDT': state=visible, max_row=43, max_column=3, raw_cells=74, formulas=0
+  - 'Sham-CCI-OFT': state=visible, max_row=46, max_column=3, raw_cells=80, formulas=0
+  - 'Sham-CCI-EPM': state=visible, max_row=42, max_column=3, raw_cells=74, formulas=0
+  - 'Sham-CCI-NOR': state=visible, max_row=31, max_column=5, raw_cells=113, formulas=0
+  - 'Sham-CCI-SPT': state=visible, max_row=43, max_column=3, raw_cells=72, formulas=0
+  - 'Ibo-Col-vonFrey': state=visible, max_row=16, max_column=6, raw_cells=62, formulas=0
+  - 'Ibo-Col-LDT': state=visible, max_row=15, max_column=6, raw_cells=63, formulas=0
+  - 'Ibo-Col-EPM': state=visible, max_row=19, max_column=6, raw_cells=68, formulas=0
+  - 'Ibo-Col-SPT': state=visible, max_row=16, max_column=6, raw_cells=67, formulas=0
+  - 'Mino-vonFrey': state=visible, max_row=6, max_column=3, raw_cells=11, formulas=0
+  - 'Mino-LDT': state=visible, max_row=6, max_column=3, raw_cells=11, formulas=0
+  - 'Mino-OFT': state=visible, max_row=6, max_column=3, raw_cells=11, formulas=0
+  - 'Mino-SPT': state=visible, max_row=6, max_column=3, raw_cells=11, formulas=0
+  - 'VBM': state=visible, max_row=16, max_column=7, raw_cells=52, formulas=0
+
+File name   : whole-cell patch.xlsx
+File size   : 16805 bytes
+SHA-256     : 735ad4ee5f184342b4ffa466290610cf78350fccabaae9a8d5f4e3a8920865e7
+Sheets      : 5 (formulas=0)
+  - 'Nestin-mature EI ratio': state=visible, max_row=23, max_column=5, raw_cells=74, formulas=0
+  - 'Nestin-newborn EI ratio': state=visible, max_row=19, max_column=3, raw_cells=29, formulas=0
+  - 'Cx3cr1-EI ratio': state=visible, max_row=18, max_column=5, raw_cells=61, formulas=0
+  - 'Female EI ratio': state=visible, max_row=25, max_column=3, raw_cells=43, formulas=0
+  - 'Sham-CCI-mino EI ratio': state=visible, max_row=25, max_column=5, raw_cells=78, formulas=0
+
+====================================================================================
+2. OBSERVATION 1: IDENTICAL RAW OOXML <v> BLOCKS (Sham-CCI-vonFrey vs Ibo-Col-vonFrey)
+====================================================================================
+Block: Day7 Sham vs Sham-IBO (B2:B8 vs C2:C8)
+  Sham-CCI-vonFrey!B2 = '33.159999999999997' | Ibo-Col-vonFrey!C2 = '33.159999999999997' | exact=True
+  Sham-CCI-vonFrey!B3 = '31.58' | Ibo-Col-vonFrey!C3 = '31.58' | exact=True
+  Sham-CCI-vonFrey!B4 = '28.3' | Ibo-Col-vonFrey!C4 = '28.3' | exact=True
+  Sham-CCI-vonFrey!B5 = '39.28' | Ibo-Col-vonFrey!C5 = '39.28' | exact=True
+  Sham-CCI-vonFrey!B6 = '37.68' | Ibo-Col-vonFrey!C6 = '37.68' | exact=True
+  Sham-CCI-vonFrey!B7 = '36.64' | Ibo-Col-vonFrey!C7 = '36.64' | exact=True
+  Sham-CCI-vonFrey!B8 = '34.44' | Ibo-Col-vonFrey!C8 = '34.44' | exact=True
+  Block exact raw XML <v> matches: 7/7
+Block: Day7 CCI vs CCI-IBO (C2:C8 vs D2:D8)
+  Sham-CCI-vonFrey!C2 = '12.28' | Ibo-Col-vonFrey!D2 = '12.28' | exact=True
+  Sham-CCI-vonFrey!C3 = '13.1' | Ibo-Col-vonFrey!D3 = '13.1' | exact=True
+  Sham-CCI-vonFrey!C4 = '12.46' | Ibo-Col-vonFrey!D4 = '12.46' | exact=True
+  Sham-CCI-vonFrey!C5 = '11.66' | Ibo-Col-vonFrey!D5 = '11.66' | exact=True
+  Sham-CCI-vonFrey!C6 = '11.52' | Ibo-Col-vonFrey!D6 = '11.52' | exact=True
+  Sham-CCI-vonFrey!C7 = '13.96' | Ibo-Col-vonFrey!D7 = '13.96' | exact=True
+  Sham-CCI-vonFrey!C8 = '12.49667' | Ibo-Col-vonFrey!D8 = '12.49667' | exact=True
+  Block exact raw XML <v> matches: 7/7
+Block: Day30 Sham vs Sham-IBO (B11:B14 vs C11:C14)
+  Sham-CCI-vonFrey!B11 = '40' | Ibo-Col-vonFrey!C11 = '40' | exact=True
+  Sham-CCI-vonFrey!B12 = '39.066670000000002' | Ibo-Col-vonFrey!C12 = '39.066670000000002' | exact=True
+  Sham-CCI-vonFrey!B13 = '40' | Ibo-Col-vonFrey!C13 = '40' | exact=True
+  Sham-CCI-vonFrey!B14 = '39.688890000000001' | Ibo-Col-vonFrey!C14 = '39.688890000000001' | exact=True
+  Block exact raw XML <v> matches: 4/4
+Block: Day30 CCI vs CCI-IBO (C11:C15 vs D11:D15)
+  Sham-CCI-vonFrey!C11 = '22.524999999999999' | Ibo-Col-vonFrey!D11 = '22.524999999999999' | exact=True
+  Sham-CCI-vonFrey!C12 = '21.45' | Ibo-Col-vonFrey!D12 = '21.45' | exact=True
+  Sham-CCI-vonFrey!C13 = '18.16667' | Ibo-Col-vonFrey!D13 = '18.16667' | exact=True
+  Sham-CCI-vonFrey!C14 = '17.940000000000001' | Ibo-Col-vonFrey!D14 = '17.940000000000001' | exact=True
+  Sham-CCI-vonFrey!C15 = '20.020420000000001' | Ibo-Col-vonFrey!D15 = '20.020420000000001' | exact=True
+  Block exact raw XML <v> matches: 5/5
+Additional cell match: Ibo-Col-vonFrey!C15 = '37.68' vs Sham-CCI-vonFrey!B6 = '37.68' | exact=True
+Total paired block exact raw XML <v> matches: 23/23 (+1 cell C15 == B6)
+Sibling assay exact-value overlap check (Sham-CCI-* vs Ibo-Col-*):
+  LDT: Sham-CCI unique numeric=59, Ibo-Col unique numeric=49, shared exact=0
+  EPM: Sham-CCI unique numeric=56, Ibo-Col unique numeric=54, shared exact=2
+  SPT: Sham-CCI unique numeric=60, Ibo-Col unique numeric=53, shared exact=1
+
+====================================================================================
+3. OBSERVATION 2: TRAILING REPLICATES MATCHING ARITHMETIC MEAN OF PRECEDING CELLS
+====================================================================================
+  Sham-CCI-vonFrey!C8 (mirrored at Ibo-Col-vonFrey!D8) [Day7 CCI]:
+    raw <v>='12.49667', preceding n=6, mean(preceding)=12.49666667, abs_diff=3.33e-06
+    SD full=0.837410 vs excl=0.917337 (ratio=0.9129, delta=-8.7%)
+    SEM full=0.316511 vs excl=0.374501 (ratio=0.8452, delta=-15.5%)
+  Sham-CCI-vonFrey!B14 (mirrored at Ibo-Col-vonFrey!C14) [Day30 Sham]:
+    raw <v>='39.688890000000001', preceding n=3, mean(preceding)=39.68889000, abs_diff=0.00e+00
+    SD full=0.439976 vs excl=0.538858 (ratio=0.8165, delta=-18.4%)
+    SEM full=0.219988 vs excl=0.311110 (ratio=0.7071, delta=-29.3%)
+  Sham-CCI-vonFrey!C15 (mirrored at Ibo-Col-vonFrey!D15) [Day30 CCI]:
+    raw <v>='20.020420000000001', preceding n=4, mean(preceding)=20.02041750, abs_diff=2.50e-06
+    SD full=2.005066 vs excl=2.315251 (ratio=0.8660, delta=-13.4%)
+    SEM full=0.896693 vs excl=1.157625 (ratio=0.7746, delta=-22.5%)
+  Day30 Sham vs CCI Welch t-test (full n=4 vs 5): t=21.3027, p=1.14e-05
+  Day30 Sham vs CCI Welch t-test (excl B14,C15; n=3 vs 4): t=16.4081, p=2.25e-04
+
+====================================================================================
+4. OBSERVATION 3: IDENTICAL TERMINAL PAIR ACROSS ASSAYS (Sham-CCI-OFT vs Sham-CCI-SPT)
+====================================================================================
+  Sham-CCI-SPT!C34 = '2.84' vs Sham-CCI-OFT!C33 = '2.84' | exact=True
+  Sham-CCI-SPT!C35 = '2.2400000000000002' vs Sham-CCI-OFT!C34 = '2.2400000000000002' | exact=True
+  25 fps (0.04 s) frame-grid check: 71 * 0.04 = 2.84, 56 * 0.04 = 2.24
+  Sham-CCI-SPT Day30 Sham (B26:B29, n=4): ['97.6371951', '96.469622299999997', '86.603375499999999', '97.714736000000002']
+  Sham-CCI-SPT Day30 CCI (C26:C35, n=10): ['89.207735499999998', '98.427672999999999', '93.970522599999995', '13.586956499999999', '84.194977800000004', '71.144674100000003', '73.9073712', '85.343511500000005', '2.84', '2.2400000000000002']
+  MAD modified Z-scores within Day30 CCI: C34 (2.84) M_i=-4.100, C35 (2.24) M_i=-4.132
+  Day30 Sham (n=4): mean=94.6062, SD=5.3656
+  Day30 CCI full (n=10): mean=61.4863, SD=39.1076
+  Day30 CCI excl C34:C35 (n=8): mean=76.2229, SD=26.9332
+  Mean shift (excl - full): +14.7366 percentage points
+  Welch t-test   : full t=2.6172, p=0.02612 | excl C34:C35 t=1.8582, p=0.10003
+  Student t-test : full t=1.6478, p=0.12531 | excl C34:C35 t=1.3210, p=0.21593
+  Mann-Whitney U : full U=34.0, p=0.05395 | excl C34:C35 U=26.0, p=0.10909
+
+====================================================================================
+5. OBSERVATION 4: IDENTICAL 9-CELL SHAM SERIES (whole-cell patch.xlsx)
+====================================================================================
+  Nestin-mature EI ratio!B2 = '0.23089199999999999' | Nestin-newborn EI ratio!B2 = '0.23089199999999999' | exact=True
+  Nestin-mature EI ratio!B3 = '0.39909699999999998' | Nestin-newborn EI ratio!B3 = '0.39909699999999998' | exact=True
+  Nestin-mature EI ratio!B4 = '0.245423' | Nestin-newborn EI ratio!B4 = '0.245423' | exact=True
+  Nestin-mature EI ratio!B5 = '0.287964' | Nestin-newborn EI ratio!B5 = '0.287964' | exact=True
+  Nestin-mature EI ratio!B6 = '0.37673200000000001' | Nestin-newborn EI ratio!B6 = '0.37673200000000001' | exact=True
+  Nestin-mature EI ratio!B7 = '0.31157800000000002' | Nestin-newborn EI ratio!B7 = '0.31157800000000002' | exact=True
+  Nestin-mature EI ratio!B8 = '0.37113099999999999' | Nestin-newborn EI ratio!B8 = '0.37113099999999999' | exact=True
+  Nestin-mature EI ratio!B9 = '0.31241099999999999' | Nestin-newborn EI ratio!B9 = '0.31241099999999999' | exact=True
+  Nestin-mature EI ratio!B10 = '0.247361' | Nestin-newborn EI ratio!B10 = '0.247361' | exact=True
+  Exact raw XML <v> matches across B2:B10: 9/9
+  B2:B10 (n=9)  : mean=0.309177, SD=0.062217, max=0.399097
+  B11:B20 (n=10): mean=0.376828, SD=0.155221, max=0.726024
+  B2:B20 (n=19) : mean=0.344782, SD=0.122359, max=0.726024
+  SD ratio (n=9 / n=19): 0.5085
+  Two-sided Mann-Whitney U (B2:B10 vs B11:B20): U=36.0, p=0.4877
+  Newborn Sham (n=9) vs CCI (n=17) Welch t-test : t=-3.5823, p=0.00180
+  Full Sham (n=19) vs CCI (n=17) Welch t-test   : t=-2.7796, p=0.01018
+
+====================================================================================
+6. OBSERVATION 5: LOCALIZED EXACT REPETITIONS (Sham-CCI-LDT, Sham-CCI-NOR, Ibo-Col-LDT)
+====================================================================================
+  Sham-CCI-LDT Day30 CCI (C29='58.48', C30='10.92') vs Day100 CCI (C41='58.48', C42='10.92') | exact=True
+    Day100 LDT Welch t-test: full (n=6 vs 10) t=2.4317, p=0.05114 | excl C41:C42 (n=6 vs 8) t=2.3913, p=0.05186
+  Sham-CCI-NOR Day30 CCI row 26 (D26='26.52', E26='39.28') vs row 28 (D28='26.52', E28='39.28') | exact=True
+    Day30 NOR paired t-test: full (n=8) t=-3.9771, p=0.00534 | excl row 28 (n=7) t=-3.4024, p=0.01445
+  Ibo-Col-LDT Day30 Sham-IBO (C13='73.85333') vs Sham-Col (E13='73.85333') | exact=True
+
+VERIFICATION COMPLETED SUCCESSFULLY (EXIT 0).

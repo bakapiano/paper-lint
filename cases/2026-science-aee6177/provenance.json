@@ -1,0 +1,28 @@
+{
+  "case_id": "2026-science-aee6177",
+  "doi": "10.1126/science.aee6177",
+  "title": "From chronic pain to depression: Neurogenesis-driven microglial remodeling in the hippocampal dentate gyrus",
+  "journal": "Science",
+  "pub_date": "2026-03-19",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Zenodo (doi:10.5281/zenodo.18358465)",
+  "repository_url": "https://zenodo.org/records/18358465",
+  "files": [
+    {
+      "filename": "behavior data-rats.xlsx",
+      "sha256": "effc57ca652bc054c425cb82bbf2fb754f6baa85512e8f4e2f1f2b021fb6e4f4",
+      "bytes": 30537,
+      "source_url": "https://zenodo.org/api/records/18358465/files/behavior%20data-rats.xlsx/content",
+      "license": "Zenodo open-access deposit (see record metadata)"
+    },
+    {
+      "filename": "whole-cell patch.xlsx",
+      "sha256": "735ad4ee5f184342b4ffa466290610cf78350fccabaae9a8d5f4e3a8920865e7",
+      "bytes": 16805,
+      "source_url": "https://zenodo.org/api/records/18358465/files/whole-cell%20patch.xlsx/content",
+      "license": "Zenodo open-access deposit (see record metadata)"
+    }
+  ]
+}

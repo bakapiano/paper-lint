@@ -1,0 +1,30 @@
+{
+  "case_id": "2026-science-aee6277",
+  "doi": "10.1126/science.aee6277",
+  "title": "A sub–10-millisecond neural dynamical system based on phase-change memristors",
+  "journal": "Science",
+  "pub_date": "2026-07-02",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Zenodo (doi:10.5281/zenodo.19162997)",
+  "repository_url": "https://zenodo.org/records/19162997",
+  "files": [
+    {
+      "filename": "Fig3D.xlsx",
+      "archive_member": "Data/Fig3/D/Fig3D.xlsx",
+      "sha256": "18858c70879207ae535ce6eca16bfbf6b92ab19418cc27e121ee3ba72913a932",
+      "bytes": 38058,
+      "source_url": "https://zenodo.org/api/records/19162997/files/Data.zip/content",
+      "license": "See Zenodo record"
+    },
+    {
+      "filename": "Fig3E.xlsx",
+      "archive_member": "Data/Fig3/E/Fig3E.xlsx",
+      "sha256": "26342ba0573c7cf6af0835197ac5951ff8de5ddb1a8a46f84065d5d88a8bf556",
+      "bytes": 41704,
+      "source_url": "https://zenodo.org/api/records/19162997/files/Data.zip/content",
+      "license": "See Zenodo record"
+    }
+  ]
+}

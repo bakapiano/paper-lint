@@ -1,0 +1,205 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK DIMENSIONS
+====================================================================================
+Article DOI : 10.1126/science.ady4727
+Dryad DOI   : 10.5061/dryad.pc866t23m
+File name   : ady4727_Data_2.xlsx
+File size   : 398957 bytes
+SHA-256     : 6ec1ffbdd8b06e308a20e6f5fa03682209aa844739b1bf1fe4c2c2fd82f4be18
+Sheets      : 8
+  - 'Body weight distribution data': state=visible, max_row=31, max_column=4, raw_cells=124, formulas=0
+  - 'Body length distribution data': state=visible, max_row=60, max_column=4, raw_cells=92, formulas=0
+  - 'Age structures data': state=visible, max_row=79, max_column=11, raw_cells=869, formulas=0
+  - 'Field pesticide_ aging data': state=visible, max_row=1347, max_column=32, raw_cells=37713, formulas=0
+  - 'Chronic exposure data': state=visible, max_row=74, max_column=8, raw_cells=586, formulas=0
+  - 'Chronic exposure survival data': state=visible, max_row=65, max_column=7, raw_cells=455, formulas=0
+  - 'Acute exposure data': state=visible, max_row=145, max_column=8, raw_cells=1160, formulas=0
+  - 'Acute exposure survival data': state=visible, max_row=73, max_column=7, raw_cells=511, formulas=0
+Total formula cells across all sheets: 0
+
+Target sheet summary ('Field pesticide_ aging data'):
+  Data rows (Excel 2..1347)       : 1346
+  Unique Fish IDs                    : 1346
+  Rows with >=1 numeric pesticide    : 1195
+  Pesticide columns (J..AB)          : 19
+  Non-numeric tokens in J..AB        : {'＜MQL': 9320, 'NA': 2869}
+
+====================================================================================
+2. SUMMARY OF ROW-PAIR CORRESPONDENCES (EXACT RAW OOXML <v> MATCHING)
+====================================================================================
+Total row pairs sharing >=2 exact numeric pesticide values : 92
+  Observation 1 (18/18 non-J exact; Chlorpyrifos Col J differs) : 7 pairs
+  Observation 2 (19/19 pesticide columns identical)             : 29 pairs
+  Observation 3 (18/18 J..AA exact; Butachlor Col AB differs)   : 8 pairs
+  Observation 4 (2..4 partial-column exact matches in J/N/O/R)  : 48 pairs
+Unique later-row entries (high-overlap >=6 cols)                : 44
+Unique later-row entries (partial-overlap 2..4 cols)            : 47
+Union of unique later-row entries across all 4 categories       : 78
+Total unique rows involved (earlier + later rows)               : 142
+
+====================================================================================
+3. OBSERVATION 1: FULL-PROFILE PAIRS DIFFERING SOLELY IN CHLORPYRIFOS (COL J)
+====================================================================================
+  J20 (S142006D013, 2020 Summer West Liangzi Lake, M, Age 1, RTL=0.901984539915367) <-> J561 (S82306D025, 2023 Summer East Liangzi Lake, M, Age 1, RTL=0.920303004683356)
+    K..AB exact=18/18 (numeric=9/9), raw J20='4.59566846744953', raw J561='5.95668467449531'
+    delta=+1.36101620704578 (+1.3610), d_lev=3, d_lev_digits=2, shared_dec_tail=0, longest_shared_digits=14
+  J22 (S152006D002, 2020 Summer West Liangzi Lake, F, Age 1, RTL=0.873705947219761) <-> J535 (S142306D036, 2023 Summer West Liangzi Lake, F, Age 1, RTL=0.934187994319761)
+    K..AB exact=18/18 (numeric=6/6), raw J22='6.96335546414521', raw J535='3.96335546414521'
+    delta=-3 (-3.0000), d_lev=1, d_lev_digits=1, shared_dec_tail=14, longest_shared_digits=14
+  J23 (S152006D003, 2020 Summer West Liangzi Lake, M, Age 1, RTL=1.04956316837321) <-> J554 (S72306D004, 2023 Summer East Liangzi Lake, F, Age 1, RTL=0.909635407815977)
+    K..AB exact=18/18 (numeric=9/9), raw J23='3.95232798039053', raw J554='7.95232798039053'
+    delta=+4 (+4.0000), d_lev=1, d_lev_digits=1, shared_dec_tail=14, longest_shared_digits=14
+  J24 (S92006D007, 2020 Summer West Liangzi Lake, M, Age 1, RTL=0.984224565039911) <-> J556 (S72306D045, 2023 Summer East Liangzi Lake, F, Age 1, RTL=0.81486827865571)
+    K..AB exact=18/18 (numeric=11/11), raw J24='4.64394915036699', raw J556='22.6439491503669'
+    delta=+17.99999999999991 (+18.0000), d_lev=3, d_lev_digits=3, shared_dec_tail=1, longest_shared_digits=13
+  J25 (S92006D012, 2020 Summer West Liangzi Lake, M, Age 1, RTL=1.27200179363925) <-> J557 (S72306D046, 2023 Summer East Liangzi Lake, F, Age 1, RTL=0.940810681861186)
+    K..AB exact=18/18 (numeric=11/11), raw J25='1.45668215648344', raw J557='4.56682156483442'
+    delta=+3.11013940835098 (+3.1101), d_lev=3, d_lev_digits=2, shared_dec_tail=0, longest_shared_digits=14
+  J847 (S22112D015, 2021 Winter Niushan Lake, M, Age 3, RTL=NA) <-> J1076 (S32309D025, 2023 Autumn Niushan Lake, F, Age 3, RTL=NA)
+    K..AB exact=18/18 (numeric=8/8), raw J847='0.0980678694897039', raw J1076='0.0510678694897039'
+    delta=-0.047 (-0.0470), d_lev=2, d_lev_digits=2, shared_dec_tail=13, longest_shared_digits=13
+  J848 (S22112D016, 2021 Winter Niushan Lake, F, Age 2, RTL=NA) <-> J1096 (S152309D004, 2023 Autumn West Liangzi Lake, F, Age 3, RTL=NA)
+    K..AB exact=18/18 (numeric=11/11), raw J848='0.198194478424433', raw J1096='0.195194478424433'
+    delta=-0.003 (-0.0030), d_lev=1, d_lev_digits=1, shared_dec_tail=12, longest_shared_digits=12
+
+====================================================================================
+4. OBSERVATION 2: EXACT 19/19 PESTICIDE-PROFILE MATCHES (J:AB)
+====================================================================================
+  [01] R 167 (S12106D009, 2021 Summer Niushan Lake      F Age 2) == R 195 (S112106D006, 2021 Summer West Liangzi Lake M Age 2) | numeric=10/19, raw J='0.433055325530075', raw R='0.094342088328985'
+  [02] R 348 (S62206D048, 2022 Summer East Liangzi Lake F Age 1) == R 421 (S72206D004, 2022 Summer East Liangzi Lake F Age 2) | numeric=11/19, raw J='58.5650397189566', raw R='0.133276108005321'
+  [03] R 499 (S12306D031, 2023 Summer Niushan Lake      M Age 1) == R 583 (S32306D012, 2023 Summer Niushan Lake      M Age 2) | numeric=11/19, raw J='0.823655842449698', raw R='0.031353533623792'
+  [04] R 505 (S22306D034, 2023 Summer Niushan Lake      F Age 1) == R 587 (S32306D018, 2023 Summer Niushan Lake      M Age 2) | numeric=10/19, raw J='0.562815611607802', raw R='＜MQL'
+  [05] R 564 (S12306D002, 2023 Summer Niushan Lake      F Age 2) == R 655 (S32306D010, 2023 Summer Niushan Lake      F Age 3) | numeric=10/19, raw J='1.38451905964056', raw R='0.0166288256386048'
+  [06] R 634 (S82306D008, 2023 Summer East Liangzi Lake M Age 2) == R 690 (S82306D002, 2023 Summer East Liangzi Lake F Age 3) | numeric=12/19, raw J='8.61851124851207', raw R='0.0210551317290345'
+  [07] R 837 (S12112D001, 2021 Winter Niushan Lake      M Age 1) == R1089 (S132309D010, 2023 Autumn West Liangzi Lake F Age 1) | numeric=11/19, raw J='0.0683458385330863', raw R='0.0293861236344165'
+  [08] R 838 (S12112D003, 2021 Winter Niushan Lake      M Age 3) == R1090 (S142309D001, 2023 Autumn West Liangzi Lake M Age 1) | numeric=11/19, raw J='0.227471290318761', raw R='0.0583578502332972'
+  [09] R 839 (S12112D004, 2021 Winter Niushan Lake      M Age 1) == R1091 (S142309D002, 2023 Autumn West Liangzi Lake M Age 2) | numeric=11/19, raw J='0.174336888300878', raw R='0.0255468850838953'
+  [10] R 840 (S12112D009, 2021 Winter Niushan Lake      M Age 2) == R1092 (S142309D003, 2023 Autumn West Liangzi Lake F Age 2) | numeric=10/19, raw J='0.222934452073341', raw R='0.044799913672038'
+  [11] R 841 (S12112D017, 2021 Winter Niushan Lake      F Age 3) == R1093 (S142309D006, 2023 Autumn West Liangzi Lake F Age 1) | numeric=10/19, raw J='0.042165346006257', raw R='0.0189610444402215'
+  [12] R 842 (S12112D024, 2021 Winter Niushan Lake      F Age 3) == R1094 (S152309D002, 2023 Autumn West Liangzi Lake M Age 1) | numeric=10/19, raw J='0.18806606762474', raw R='0.0725033766241196'
+  [13] R 843 (S12112D025, 2021 Winter Niushan Lake      F Age 1) == R1191 (S72312D004, 2023 Winter East Liangzi Lake F Age 3) | numeric=10/19, raw J='0.136489666331433', raw R='0.0500122654988452'
+  [14] R 844 (S12112D033, 2021 Winter Niushan Lake      F Age 2) == R1192 (S72312D005, 2023 Winter East Liangzi Lake M Age 1) | numeric=10/19, raw J='0.154673778783401', raw R='0.0670765162445194'
+  [15] R 845 (S22112D004, 2021 Winter Niushan Lake      F Age 1) == R1196 (S82311D008, 2023 Winter East Liangzi Lake F Age 1) | numeric=10/19, raw J='0.116342144642274', raw R='0.0764175220002171'
+  [16] R 846 (S22112D009, 2021 Winter Niushan Lake      M Age 1) == R1095 (S152309D003, 2023 Autumn West Liangzi Lake M Age 3) | numeric=13/19, raw J='0.190160657845755', raw R='0.0885265380255174'
+  [17] R 849 (S22112D024, 2021 Winter Niushan Lake      F Age 3) == R1097 (S152309D008, 2023 Autumn West Liangzi Lake F Age 2) | numeric=10/19, raw J='0.122987707664162', raw R='0.0207786336989388'
+  [18] R 850 (S22112D028, 2021 Winter Niushan Lake      M Age 3) == R1116 (S72309D003, 2023 Autumn East Liangzi Lake M Age 3) | numeric=10/19, raw J='0.0951127940915328', raw R='0.393622764672712'
+  [19] R1018 (S122212D007, 2022 Winter West Liangzi Lake M Age 1) == R1117 (S72309D004, 2023 Autumn East Liangzi Lake F Age 1) | numeric=12/19, raw J='0.383753663834799', raw R='0.0427265768560891'
+  [20] R1019 (S132212D003, 2022 Winter West Liangzi Lake F Age 2) == R1118 (S72309D005, 2023 Autumn East Liangzi Lake F Age 2) | numeric=12/19, raw J='0.905917611034356', raw R='0.0520787658778518'
+  [21] R1020 (S132212D004, 2022 Winter West Liangzi Lake F Age 1) == R1119 (S72309D006, 2023 Autumn East Liangzi Lake M Age 1) | numeric=12/19, raw J='0.447683392615602', raw R='0.25451667983239'
+  [22] R1021 (S132212D005, 2022 Winter West Liangzi Lake M Age 2) == R1120 (S82309D001, 2023 Autumn East Liangzi Lake M Age 2) | numeric=12/19, raw J='0.580954944979372', raw R='0.0525018914279321'
+  [23] R1022 (S142212D002, 2022 Winter West Liangzi Lake M Age 3) == R1121 (S82309D002, 2023 Autumn East Liangzi Lake M Age 2) | numeric=12/19, raw J='0.558406814230493', raw R='0.0417220025907242'
+  [24] R1023 (S142212D004, 2022 Winter West Liangzi Lake F Age 2) == R1122 (S82309D003, 2023 Autumn East Liangzi Lake F Age 1) | numeric=13/19, raw J='0.47924937719021', raw R='0.0943617908565901'
+  [25] R1024 (S142212D005, 2022 Winter West Liangzi Lake M Age 1) == R1123 (S82309D004, 2023 Autumn East Liangzi Lake F Age 2) | numeric=12/19, raw J='0.290767168278102', raw R='0.137220880128757'
+  [26] R1025 (S142212D008, 2022 Winter West Liangzi Lake F Age 3) == R1124 (S82309D005, 2023 Autumn East Liangzi Lake M Age 1) | numeric=12/19, raw J='0.354255791183866', raw R='0.261543156247261'
+  [27] R1026 (S152212D001, 2022 Winter West Liangzi Lake F Age 3) == R1164 (S142312D006, 2023 Winter West Liangzi Lake F Age 3) | numeric=11/19, raw J='0.359616411577898', raw R='0.0325270918462712'
+  [28] R1027 (S152212D004, 2022 Winter West Liangzi Lake M Age 2) == R1165 (S142312D007, 2023 Winter West Liangzi Lake F Age 1) | numeric=13/19, raw J='0.538198540159237', raw R='0.32890078377752'
+  [29] R1028 (S152212D005, 2022 Winter West Liangzi Lake F Age 2) == R1166 (S142312D008, 2023 Winter West Liangzi Lake M Age 2) | numeric=11/19, raw J='0.530446696165491', raw R='0.0639816363715717'
+
+====================================================================================
+5. OBSERVATION 3: 2023 SUMMER AGE-1 VS AGE-2 PAIRS DIFFERING SOLELY IN BUTACHLOR (COL AB)
+====================================================================================
+  2023 Summer Age 1 Butachlor summary: total=68, numeric=47 (69.1%), '＜MQL'=21
+  2023 Summer Age 2 Butachlor summary: total=72, numeric=0 (0.0%), '＜MQL'=72
+  2023 Summer Age 3 Butachlor summary: total=57, numeric=0 (0.0%), '＜MQL'=57
+  [01] R 501 (S12306D042, 2023 Summer Niushan Lake, M, Age 1, RTL='1.30623892444841', raw AB501='0.0589790210086603') <-> R 584 (S32306D015, 2023 Summer Niushan Lake, M, Age 2, RTL='0.984729870886186', raw AB584='＜MQL') | J..AA exact=18/18 (numeric=11), raw J='0.652212257473441'
+  [02] R 502 (S12306D046, 2023 Summer Niushan Lake, F, Age 1, RTL='1.53904327160383', raw AB502='0.0408496579830726') <-> R 585 (S32306D016, 2023 Summer Niushan Lake, F, Age 2, RTL='0.888675510899074', raw AB585='＜MQL') | J..AA exact=18/18 (numeric=11), raw J='0.557414297760804'
+  [03] R 503 (S22306D021, 2023 Summer Niushan Lake, M, Age 1, RTL='1.3314264595992', raw AB503='0.0671679681028984') <-> R 586 (S32306D017, 2023 Summer Niushan Lake, F, Age 2, RTL='0.995689137241621', raw AB586='＜MQL') | J..AA exact=18/18 (numeric=12), raw J='0.927600846002452'
+  [04] R 518 (S92306D024, 2023 Summer West Liangzi Lake, M, Age 1, RTL='0.959621232473771', raw AB518='0.046825502403012') <-> R 607 (S142306D002, 2023 Summer West Liangzi Lake, M, Age 2, RTL='0.756502824293366', raw AB607='＜MQL') | J..AA exact=18/18 (numeric=11), raw J='3.20057792249975'
+  [05] R 519 (S92306D028, 2023 Summer West Liangzi Lake, M, Age 1, RTL='0.992401911050437', raw AB519='0.0381651704046218') <-> R 608 (S142306D003, 2023 Summer West Liangzi Lake, M, Age 2, RTL='0.706586711472619', raw AB608='＜MQL') | J..AA exact=18/18 (numeric=10), raw J='3.34720260309644'
+  [06] R 520 (S92306D029, 2023 Summer West Liangzi Lake, F, Age 1, RTL='0.957719070796351', raw AB520='0.0552425141705911') <-> R 609 (S152306D002, 2023 Summer West Liangzi Lake, F, Age 2, RTL='0.731789672823175', raw AB609='＜MQL') | J..AA exact=18/18 (numeric=11), raw J='4.26165940908786'
+  [07] R 521 (S92306D036, 2023 Summer West Liangzi Lake, M, Age 1, RTL='1.08602404266958', raw AB521='0.0609552194055524') <-> R 610 (S152306D003, 2023 Summer West Liangzi Lake, F, Age 2, RTL='0.696275101653946', raw AB610='＜MQL') | J..AA exact=18/18 (numeric=11), raw J='3.86425971244673'
+  [08] R 526 (S112306D005, 2023 Summer West Liangzi Lake, M, Age 1, RTL='0.981722802927792', raw AB526='0.0343298860687345') <-> R 611 (S152306D005, 2023 Summer West Liangzi Lake, M, Age 2, RTL='0.617188853772344', raw AB611='＜MQL') | J..AA exact=18/18 (numeric=13), raw J='4.20430578962505'
+
+====================================================================================
+6. OBSERVATION 4: PARTIAL 2..4 PESTICIDE-COLUMN MATCHES (J, N, O, R)
+====================================================================================
+  Matching column combinations (numeric raw <v> exact):
+    ['J', 'N', 'O', 'R'] (J=Chlorpyrifos, N=Dichlorvos, O=Acetamiprid, R=Azoxystrobin): 29 pairs
+    ['J', 'R'] (J=Chlorpyrifos, R=Azoxystrobin): 9 pairs
+    ['N', 'O', 'R'] (N=Dichlorvos, O=Acetamiprid, R=Azoxystrobin): 4 pairs
+    ['J', 'N'] (J=Chlorpyrifos, N=Dichlorvos): 2 pairs
+    ['J', 'O', 'R'] (J=Chlorpyrifos, O=Acetamiprid, R=Azoxystrobin): 2 pairs
+    ['J', 'N', 'R'] (J=Chlorpyrifos, N=Dichlorvos, R=Azoxystrobin): 1 pairs
+    ['N', 'R'] (N=Dichlorvos, R=Azoxystrobin): 1 pairs
+
+  Selected {N, O, R} exact pairs where Col J shares 14 trailing decimal digits:
+    R 110 (S22106D001, 2021 Summer Niushan Lake, F, Age 1) <-> R 846 (S22112D009, 2021 Winter Niushan Lake, M, Age 1): raw J110='0.90160657845755' vs raw J846='0.190160657845755' (shared_dec_tail=14); raw N='0.132679586240037', raw O='0.017148079289168', raw R='0.0885265380255174'
+    R 110 (S22106D001, 2021 Summer Niushan Lake, F, Age 1) <-> R1095 (S152309D003, 2023 Autumn West Liangzi Lake, M, Age 3): raw J110='0.90160657845755' vs raw J1095='0.190160657845755' (shared_dec_tail=14); raw N='0.132679586240037', raw O='0.017148079289168', raw R='0.0885265380255174'
+    R 118 (S32106D015, 2021 Summer Niushan Lake, M, Age 1) <-> R 874 (S122112D005, 2021 Winter West Liangzi Lake, F, Age 3): raw J118='0.76849849308449' vs raw J874='0.176849849308449' (shared_dec_tail=14); raw N='0.0668046043397676', raw O='0.0157215471837643', raw R='0.0596032785580592'
+    R 119 (S32106D026, 2021 Summer Niushan Lake, F, Age 1) <-> R 875 (S132112D001, 2021 Winter West Liangzi Lake, F, Age 3): raw J119='0.48020953239945' vs raw J875='0.148020953239945' (shared_dec_tail=14); raw N='0.205684541861285', raw O='0.0292662740439368', raw R='0.137331405458518'
+
+  Full listing of all 48 partial-column pairs:
+  [01] R 107 (S12106D013, 2021 Summer Niushan Lake      M Age 1) ~ R 843 (S12112D025, 2021 Winter Niushan Lake      F Age 1) | cols=['J', 'R'] | J='0.136489666331433', N='＜MQL', O='＜MQL', R='0.0500122654988452'
+  [02] R 107 (S12106D013, 2021 Summer Niushan Lake      M Age 1) ~ R1191 (S72312D004, 2023 Winter East Liangzi Lake F Age 3) | cols=['J', 'R'] | J='0.136489666331433', N='＜MQL', O='＜MQL', R='0.0500122654988452'
+  [03] R 108 (S12106D058, 2021 Summer Niushan Lake      M Age 1) ~ R 844 (S12112D033, 2021 Winter Niushan Lake      F Age 2) | cols=['J', 'R'] | J='0.154673778783401', N='＜MQL', O='＜MQL', R='0.0670765162445194'
+  [04] R 108 (S12106D058, 2021 Summer Niushan Lake      M Age 1) ~ R1192 (S72312D005, 2023 Winter East Liangzi Lake M Age 1) | cols=['J', 'R'] | J='0.154673778783401', N='＜MQL', O='＜MQL', R='0.0670765162445194'
+  [05] R 109 (S12106D061, 2021 Summer Niushan Lake      F Age 1) ~ R 845 (S22112D004, 2021 Winter Niushan Lake      F Age 1) | cols=['J', 'R'] | J='0.116342144642274', N='＜MQL', O='＜MQL', R='0.0764175220002171'
+  [06] R 109 (S12106D061, 2021 Summer Niushan Lake      F Age 1) ~ R1196 (S82311D008, 2023 Winter East Liangzi Lake F Age 1) | cols=['J', 'R'] | J='0.116342144642274', N='＜MQL', O='＜MQL', R='0.0764175220002171'
+  [07] R 110 (S22106D001, 2021 Summer Niushan Lake      F Age 1) ~ R 846 (S22112D009, 2021 Winter Niushan Lake      M Age 1) | cols=['N', 'O', 'R'] | J='0.90160657845755'/'0.190160657845755', N='0.132679586240037', O='0.017148079289168', R='0.0885265380255174'
+  [08] R 110 (S22106D001, 2021 Summer Niushan Lake      F Age 1) ~ R1095 (S152309D003, 2023 Autumn West Liangzi Lake M Age 3) | cols=['N', 'O', 'R'] | J='0.90160657845755'/'0.190160657845755', N='0.132679586240037', O='0.017148079289168', R='0.0885265380255174'
+  [09] R 112 (S22106D005, 2021 Summer Niushan Lake      F Age 1) ~ R 848 (S22112D016, 2021 Winter Niushan Lake      F Age 2) | cols=['J', 'N', 'R'] | J='0.198194478424433', N='0.08179218225592', O='＜MQL', R='0.0394042948205226'
+  [10] R 112 (S22106D005, 2021 Summer Niushan Lake      F Age 1) ~ R1096 (S152309D004, 2023 Autumn West Liangzi Lake F Age 3) | cols=['N', 'R'] | J='0.198194478424433'/'0.195194478424433', N='0.08179218225592', O='＜MQL', R='0.0394042948205226'
+  [11] R 113 (S22106D006, 2021 Summer Niushan Lake      M Age 1) ~ R 849 (S22112D024, 2021 Winter Niushan Lake      F Age 3) | cols=['J', 'R'] | J='0.122987707664162', N='＜MQL', O='＜MQL', R='0.0207786336989388'
+  [12] R 113 (S22106D006, 2021 Summer Niushan Lake      M Age 1) ~ R1097 (S152309D008, 2023 Autumn West Liangzi Lake F Age 2) | cols=['J', 'R'] | J='0.122987707664162', N='＜MQL', O='＜MQL', R='0.0207786336989388'
+  [13] R 115 (S22106D009, 2021 Summer Niushan Lake      M Age 1) ~ R 871 (S122112D001, 2021 Winter West Liangzi Lake F Age 3) | cols=['J', 'N', 'O', 'R'] | J='0.300341437162384', N='0.205576391580566', O='0.0218086342717527', R='0.0292420441016034'
+  [14] R 116 (S22106D010, 2021 Summer Niushan Lake      F Age 1) ~ R 872 (S122112D002, 2021 Winter West Liangzi Lake M Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.266839592035303', N='0.341322302811611', O='0.0241858815121061', R='0.0910940228786746'
+  [15] R 117 (S22106D020, 2021 Summer Niushan Lake      F Age 1) ~ R 873 (S122112D004, 2021 Winter West Liangzi Lake M Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.167054431278322', N='0.135289514797952', O='0.0146866874486742', R='0.0584245631509959'
+  [16] R 118 (S32106D015, 2021 Summer Niushan Lake      M Age 1) ~ R 874 (S122112D005, 2021 Winter West Liangzi Lake F Age 3) | cols=['N', 'O', 'R'] | J='0.76849849308449'/'0.176849849308449', N='0.0668046043397676', O='0.0157215471837643', R='0.0596032785580592'
+  [17] R 119 (S32106D026, 2021 Summer Niushan Lake      F Age 1) ~ R 875 (S132112D001, 2021 Winter West Liangzi Lake F Age 3) | cols=['N', 'O', 'R'] | J='0.48020953239945'/'0.148020953239945', N='0.205684541861285', O='0.0292662740439368', R='0.137331405458518'
+  [18] R 120 (S32106D027, 2021 Summer Niushan Lake      F Age 1) ~ R 876 (S132112D003, 2021 Winter West Liangzi Lake M Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.208019968194298', N='0.146233852414143', O='0.028951182586149', R='0.15998509828006'
+  [19] R 121 (S32106D029, 2021 Summer Niushan Lake      M Age 1) ~ R 877 (S132112D004, 2021 Winter West Liangzi Lake F Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.432913719200276', N='0.190356353980223', O='0.0232983516989196', R='0.121311275643263'
+  [20] R 122 (S32106D034, 2021 Summer Niushan Lake      F Age 1) ~ R 878 (S132112D005, 2021 Winter West Liangzi Lake M Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.242824411514244', N='0.163156739517121', O='0.0526108294820548', R='0.0776636353043084'
+  [21] R 123 (S32106D035, 2021 Summer Niushan Lake      M Age 1) ~ R 879 (S142112D001, 2021 Winter West Liangzi Lake M Age 3) | cols=['J', 'N', 'O', 'R'] | J='0.153221424509968', N='0.370978583694673', O='0.0417507592443206', R='0.0633898146151445'
+  [22] R 237 (S12106D003, 2021 Summer Niushan Lake      M Age 3) ~ R 880 (S142112D002, 2021 Winter West Liangzi Lake F Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.303060065786924', N='0.1243205715832', O='0.027502791950808', R='0.0816759337949706'
+  [23] R 238 (S12106D004, 2021 Summer Niushan Lake      F Age 3) ~ R 881 (S142112D003, 2021 Winter West Liangzi Lake M Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.160678232084946', N='0.166820081522119', O='0.0193467968246468', R='0.08071526389744'
+  [24] R 239 (S12106D005, 2021 Summer Niushan Lake      F Age 3) ~ R 882 (S152112D001, 2021 Winter West Liangzi Lake F Age 3) | cols=['J', 'N', 'O', 'R'] | J='0.269513846970083', N='0.143433509298154', O='0.027224588824509', R='0.133033755916681'
+  [25] R 240 (S12106D007, 2021 Summer Niushan Lake      F Age 3) ~ R1018 (S122212D007, 2022 Winter West Liangzi Lake M Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.383753663834799', N='0.140990929590592', O='0.0107307085413968', R='0.0427265768560891'
+  [26] R 240 (S12106D007, 2021 Summer Niushan Lake      F Age 3) ~ R1117 (S72309D004, 2023 Autumn East Liangzi Lake F Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.383753663834799', N='0.140990929590592', O='0.0107307085413968', R='0.0427265768560891'
+  [27] R 241 (S12106D012, 2021 Summer Niushan Lake      F Age 3) ~ R1019 (S132212D003, 2022 Winter West Liangzi Lake F Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.905917611034356', N='0.229303034715295', O='0.0149518761845086', R='0.0520787658778518'
+  [28] R 241 (S12106D012, 2021 Summer Niushan Lake      F Age 3) ~ R1118 (S72309D005, 2023 Autumn East Liangzi Lake F Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.905917611034356', N='0.229303034715295', O='0.0149518761845086', R='0.0520787658778518'
+  [29] R 242 (S12106D014, 2021 Summer Niushan Lake      M Age 3) ~ R1020 (S132212D004, 2022 Winter West Liangzi Lake F Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.447683392615602', N='0.114189706172856', O='0.0197547959282198', R='0.25451667983239'
+  [30] R 242 (S12106D014, 2021 Summer Niushan Lake      M Age 3) ~ R1119 (S72309D006, 2023 Autumn East Liangzi Lake M Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.447683392615602', N='0.114189706172856', O='0.0197547959282198', R='0.25451667983239'
+  [31] R 243 (S12106D018, 2021 Summer Niushan Lake      F Age 3) ~ R1021 (S132212D005, 2022 Winter West Liangzi Lake M Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.580954944979372', N='0.128062529151725', O='0.0128248921293301', R='0.0525018914279321'
+  [32] R 243 (S12106D018, 2021 Summer Niushan Lake      F Age 3) ~ R1120 (S82309D001, 2023 Autumn East Liangzi Lake M Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.580954944979372', N='0.128062529151725', O='0.0128248921293301', R='0.0525018914279321'
+  [33] R 244 (S22106D008, 2021 Summer Niushan Lake      F Age 3) ~ R1022 (S142212D002, 2022 Winter West Liangzi Lake M Age 3) | cols=['J', 'N', 'O', 'R'] | J='0.558406814230493', N='0.133891873263106', O='0.0159466551619309', R='0.0417220025907242'
+  [34] R 244 (S22106D008, 2021 Summer Niushan Lake      F Age 3) ~ R1121 (S82309D002, 2023 Autumn East Liangzi Lake M Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.558406814230493', N='0.133891873263106', O='0.0159466551619309', R='0.0417220025907242'
+  [35] R 245 (S22106D019, 2021 Summer Niushan Lake      M Age 3) ~ R1023 (S142212D004, 2022 Winter West Liangzi Lake F Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.47924937719021', N='0.107432306825781', O='0.0183265785082174', R='0.0943617908565901'
+  [36] R 245 (S22106D019, 2021 Summer Niushan Lake      M Age 3) ~ R1122 (S82309D003, 2023 Autumn East Liangzi Lake F Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.47924937719021', N='0.107432306825781', O='0.0183265785082174', R='0.0943617908565901'
+  [37] R 246 (S22106D023, 2021 Summer Niushan Lake      F Age 3) ~ R1024 (S142212D005, 2022 Winter West Liangzi Lake M Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.290767168278102', N='0.115108933807853', O='0.0213470465868359', R='0.137220880128757'
+  [38] R 246 (S22106D023, 2021 Summer Niushan Lake      F Age 3) ~ R1123 (S82309D004, 2023 Autumn East Liangzi Lake F Age 2) | cols=['J', 'N', 'O', 'R'] | J='0.290767168278102', N='0.115108933807853', O='0.0213470465868359', R='0.137220880128757'
+  [39] R 247 (S22106D036, 2021 Summer Niushan Lake      F Age 3) ~ R 883 (S152112D005, 2021 Winter West Liangzi Lake F Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.18638727385445', N='0.137737315207319', O='0.0353049733740407', R='0.0596571592511245'
+  [40] R 248 (S32106D001, 2021 Summer Niushan Lake      F Age 3) ~ R 884 (S152112D008, 2021 Winter West Liangzi Lake M Age 2) | cols=['J', 'O', 'R'] | J='0.287024922843211', N='＜MQL', O='0.0271018336985353', R='0.0449079434870453'
+  [41] R 249 (S32106D003, 2021 Summer Niushan Lake      F Age 3) ~ R1169 (S152312D005, 2023 Winter West Liangzi Lake F Age 3) | cols=['J', 'N', 'O', 'R'] | J='0.246767859763722', N='0.214931666901928', O='0.015835429163614', R='0.0561398620533822'
+  [42] R 250 (S32106D004, 2021 Summer Niushan Lake      F Age 3) ~ R1190 (S72312D003, 2023 Winter East Liangzi Lake F Age 2) | cols=['J', 'O', 'R'] | J='0.188673869527521', N='＜MQL', O='0.00687632493614088', R='0.0798220621932958'
+  [43] R 251 (S32106D006, 2021 Summer Niushan Lake      M Age 3) ~ R 852 (S22112D046, 2021 Winter Niushan Lake      F Age 3) | cols=['J', 'N', 'O', 'R'] | J='0.178723432392955', N='0.234654000913985', O='0.018852584382463', R='0.0310473524055677'
+  [44] R 252 (S32106D009, 2021 Summer Niushan Lake      F Age 3) ~ R 853 (S32112D001, 2021 Winter Niushan Lake      F Age 2) | cols=['J', 'R'] | J='0.230447845915183', N='＜MQL', O='＜MQL', R='0.0454852050159151'
+  [45] R 253 (S32106D010, 2021 Summer Niushan Lake      F Age 3) ~ R 854 (S32112D006, 2021 Winter Niushan Lake      M Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.270057973839064', N='0.154589561610539', O='0.0190199436167466', R='0.0220780053153886'
+  [46] R 254 (S32106D011, 2021 Summer Niushan Lake      M Age 3) ~ R 855 (S32112D015, 2021 Winter Niushan Lake      F Age 1) | cols=['J', 'N', 'O', 'R'] | J='0.169775286110405', N='0.217318645998375', O='0.00961645685032342', R='0.0343214057351693'
+  [47] R 846 (S22112D009, 2021 Winter Niushan Lake      M Age 1) ~ R 892 (S52112D010, 2021 Winter East Liangzi Lake F Age 2) | cols=['J', 'N'] | J='0.190160657845755', N='0.132679586240037', O='0.017148079289168'/'＜MQL', R='0.0885265380255174'/'0.0604593706072358'
+  [48] R 892 (S52112D010, 2021 Winter East Liangzi Lake F Age 2) ~ R1095 (S152309D003, 2023 Autumn West Liangzi Lake M Age 3) | cols=['J', 'N'] | J='0.190160657845755', N='0.132679586240037', O='＜MQL'/'0.017148079289168', R='0.0604593706072358'/'0.0885265380255174'
+
+====================================================================================
+7. OBSERVATION 5: COHORT-LEVEL SENSITIVITY SUMMARY (2023 AUTUMN & 2023 WINTER)
+====================================================================================
+
+  2023 Autumn Inter-Lake Comparison (Full Table vs Excluding 78 Later-Row Entries):
+    Chlorpyrifos (Col J): Kruskal-Wallis Full H=7.5675 (p=0.0227) -> Subset H=1.9850 (p=0.3707)
+      Niushan Lake     : n=24->23 | mean=0.5066->0.5264 | SEM=0.0594->0.0585 (ratio=1.016)
+      West Liangzi Lake: n=24->15 | mean=0.3621->0.4838 | SEM=0.0586->0.0777 (ratio=0.754)
+      East Liangzi Lake: n=24->15 | mean=0.6124->0.7068 | SEM=0.0855->0.1250 (ratio=0.684)
+    Summed Detected Pesticides (J:AB): Kruskal-Wallis Full H=6.7861 (p=0.0336) -> Subset H=29.8395 (p=3.31e-07)
+      Niushan Lake     : n=24->23 | mean=27.3920->28.3344 | SEM=2.9189->2.8854 (ratio=1.012)
+      West Liangzi Lake: n=24->15 | mean=17.0214->21.6637 | SEM=1.7049->1.8277 (ratio=0.933)
+      East Liangzi Lake: n=24->15 | mean=52.8925->81.3937 | SEM=10.7373->12.1769 (ratio=0.882)
+
+  2023 Winter Inter-Lake Comparison (Full Table vs Excluding 78 Later-Row Entries):
+    Chlorpyrifos (Col J): Kruskal-Wallis Full H=2.4426 (p=0.2949) -> Subset H=4.3741 (p=0.1122)
+      Niushan Lake     : n=24->24 | mean=0.5395->0.5395 | SEM=0.0778->0.0778 (ratio=1.000)
+      West Liangzi Lake: n=22->18 | mean=0.3684->0.3572 | SEM=0.0409->0.0479 (ratio=0.855)
+      East Liangzi Lake: n=22->18 | mean=0.6390->0.7479 | SEM=0.1744->0.2052 (ratio=0.850)
+    Summed Detected Pesticides (J:AB): Kruskal-Wallis Full H=10.0365 (p=0.0066) -> Subset H=16.3693 (p=0.0003)
+      Niushan Lake     : n=24->24 | mean=22.0805->22.0805 | SEM=2.3786->2.3786 (ratio=1.000)
+      West Liangzi Lake: n=24->20 | mean=16.1793->18.2467 | SEM=1.5770->1.4885 (ratio=1.059)
+      East Liangzi Lake: n=24->20 | mean=75.4169->88.6782 | SEM=14.2739->15.5049 (ratio=0.921)
+
+VERIFICATION COMPLETE (exit code 0).

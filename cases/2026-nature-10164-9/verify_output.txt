@@ -1,0 +1,196 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK INVENTORY
+====================================================================================
+Article DOI : 10.1038/s41586-026-10164-9
+Journal     : Nature, Vol. 651, Issue 8105, pp. 371-376 (2026-02-25)
+
+File name   : 41586_2026_10164_MOESM11_ESM.xlsx
+File size   : 185313 bytes
+SHA-256     : fb405a5ee3c31289e144ff399cae4071f332eb79b845a7c0549dd25d4358b68c
+Sheets      : 3 (formulas=0)
+  - 'Fig. 1d': state=visible, max_row=288, max_column=7, formulas=0
+  - 'Fig. 1e': state=visible, max_row=83, max_column=2, formulas=0
+  - 'Fig. 1f': state=visible, max_row=4444, max_column=6, formulas=0
+
+File name   : 41586_2026_10164_MOESM12_ESM.xlsx
+File size   : 11520 bytes
+SHA-256     : a1b868336d5a49453a24f320956143543fdad8427bb784570386df968222c11a
+Sheets      : 2 (formulas=0)
+  - 'Fig. 2j': state=visible, max_row=32, max_column=10, formulas=0
+  - 'Fig. 2k': state=visible, max_row=12, max_column=4, formulas=0
+
+File name   : 41586_2026_10164_MOESM13_ESM.xlsx
+File size   : 328759 bytes
+SHA-256     : f599872232ccc3a1b1b998c71459691c037902265c06f9c27473c058447f3ce9
+Sheets      : 4 (formulas=0)
+  - 'Fig. 3a': state=visible, max_row=3514, max_column=8, formulas=0
+  - 'Fig. 3b': state=visible, max_row=1171, max_column=8, formulas=0
+  - 'Fig. 3d': state=visible, max_row=7346, max_column=7, formulas=0
+  - 'Fig. 3e': state=visible, max_row=1751, max_column=8, formulas=0
+
+File name   : 41586_2026_10164_MOESM14_ESM.xlsx
+File size   : 14780 bytes
+SHA-256     : 4c222a9a1b8996cbba869df329dc8bbc91e179bea1a12f09c3b7948829ca5a46
+Sheets      : 3 (formulas=0)
+  - 'Fig. 4b': state=visible, max_row=8, max_column=3, formulas=0
+  - 'Fig. 4c': state=visible, max_row=4, max_column=5, formulas=0
+  - 'Fig. 4e': state=visible, max_row=23, max_column=10, formulas=0
+
+Total sheets across 4 workbooks: 12; total formula cells: 0
+
+====================================================================================
+2. OBSERVATION 1: Fig. 3b SEGMENT CORRESPONDENCES WITH Fig. 3a & EDGE PATTERNS
+   File: 41586_2026_10164_MOESM13_ESM.xlsx
+====================================================================================
+  Seg  1: Fig. 3b B12:B69 (len= 58, t=0.94..5.82 s) == Fig. 3a Dry (Col B) B125:B182 | raw_xml_exact=58/58 | start_v=-2.6079999999999999E-2, end_v=-3.8600000000000001E-3
+  Seg  2: Fig. 3b B70:B83 (len= 14, t=5.89..7.01 s) == Fig. 3a Dry (Col B) B197:B210 | raw_xml_exact=14/14 | start_v=-6.5740000000000007E-2, end_v=-4.0370000000000003E-2
+  Seg  3: Fig. 3b B88:B112 (len= 25, t=7.44..9.49 s) == Fig. 3a Dry (Col B) B1733:B1757 | raw_xml_exact=25/25 | start_v=-9.7999999999999997E-3, end_v=-6.9180000000000005E-2
+  Seg  4: Fig. 3b B123:B356 (len=234, t=10.43..30.33 s) == Fig. 3a Fully wet (Col C) C3088:C3321 | raw_xml_exact=234/234 | start_v=21.99267, end_v=22.197929999999999
+  Seg  5: Fig. 3b B490:B635 (len=146, t=41.77..54.16 s) == Fig. 3a Dry (Col B) B208:B353 | raw_xml_exact=146/146 | start_v=-6.3E-3, end_v=-1.7420000000000001E-2
+  Seg  6: Fig. 3b B636:B646 (len= 11, t=54.25..55.11 s) == Fig. 3a Dry (Col B) B624:B634 | raw_xml_exact=11/11 | start_v=-6.812E-2, end_v=-3.3860000000000001E-2
+  Seg  7: Fig. 3b B648:B657 (len= 10, t=55.29..56.05 s) == Fig. 3a Dry (Col B) B820:B829 | raw_xml_exact=10/10 | start_v=-0.11158999999999999, end_v=-1.14E-2
+  Seg  8: Fig. 3b B661:B702 (len= 42, t=56.39..59.90 s) == Fig. 3a Dry (Col B) B861:B902 | raw_xml_exact=42/42 | start_v=-4.7410000000000001E-2, end_v=-4.7460000000000002E-2
+  Seg  9: Fig. 3b B710:B911 (len=202, t=60.57..77.75 s) == Fig. 3a Fully wet (Col C) C3313:C3514 | raw_xml_exact=202/202 | start_v=22.208559999999999, end_v=22.463249999999999
+  Seg 10: Fig. 3b B1073:B1082 (len= 10, t=91.61..92.37 s) == Fig. 3a Dry (Col B) B898:B907 | raw_xml_exact=10/10 | start_v=-8.6660000000000001E-2, end_v=-6.5000000000000002E-2
+  Seg 11: Fig. 3b B1083:B1087 (len=  5, t=92.46..92.80 s) == Fig. 3a Dry (Col B) B966:B970 | raw_xml_exact=5/5 | start_v=-7.1120000000000003E-2, end_v=-8.0379999999999993E-2
+  Seg 12: Fig. 3b B1088:B1104 (len= 17, t=92.89..94.26 s) == Fig. 3a Dry (Col B) B867:B883 | raw_xml_exact=17/17 | start_v=-5.185E-2, end_v=3.6630000000000003E-2
+  Seg 13: Fig. 3b B1105:B1138 (len= 34, t=94.33..97.16 s) == Fig. 3a Dry (Col B) B1064:B1097 | raw_xml_exact=34/34 | start_v=-4.8719999999999999E-2, end_v=-6.4700000000000001E-3
+  Seg 14: Fig. 3b B1139:B1171 (len= 33, t=97.25..99.97 s) == Fig. 3a Dry (Col B) B1102:B1134 | raw_xml_exact=33/33 | start_v=4.6429999999999999E-2, end_v=-2.9819999999999999E-2
+
+  Segment summary: 14 contiguous segments (12 Dry, 2 Fully wet); 841/1170 (71.9%) rows match Fig. 3a (raw OOXML <v> exact: 841/841).
+  Dry segments total  : 405 rows; OFF baseline (<1 mV): 405/442 (91.6%).
+  Wet segments total  : 436 rows; ON plateau (>20 mV): 436/715 (61.0%).
+
+  Falling-edge cell pairs in Fig. 3b (B480:B493 vs B1059:B1072):
+    B480 (raw_v=21.362030000000001) <-> B1059 (raw_v=18.362030000000001) | diff=-3.000000
+    B481 (raw_v=18.329070000000002) <-> B1060 (raw_v=14.32907) | diff=-4.000000
+    B482 (raw_v=12.474119999999999) <-> B1061 (raw_v=10.474119999999999) | diff=-2.000000
+    B483 (raw_v=8.0190000000000001) <-> B1062 (raw_v=7.0190000000000001) | diff=-1.000000
+    B484 (raw_v=4.0472200000000003) <-> B1063 (raw_v=4.0472200000000003) | diff=+0.000000
+    B485 (raw_v=2.0555300000000001) <-> B1064 (raw_v=2.0555300000000001) | diff=+0.000000
+    B486 (raw_v=1.01963) <-> B1065 (raw_v=1.01963) | diff=+0.000000
+    B487 (raw_v=0.51485000000000003) <-> B1066 (raw_v=0.51485000000000003) | diff=+0.000000
+    B488 (raw_v=0.21779000000000001) <-> B1067 (raw_v=0.21779000000000001) | diff=+0.000000
+    B489 (raw_v=-0.11020000000000001) <-> B1068 (raw_v=-0.11020000000000001) | diff=+0.000000
+    B490 (raw_v=-6.3E-3) <-> B1069 (raw_v=-6.3E-3) | diff=+0.000000
+    B491 (raw_v=-3.1649999999999998E-2) <-> B1070 (raw_v=-3.1649999999999998E-2) | diff=+0.000000
+    B492 (raw_v=-4.0370000000000003E-2) <-> B1071 (raw_v=-4.0370000000000003E-2) | diff=+0.000000
+    B493 (raw_v=-9.468E-2) <-> B1072 (raw_v=-9.468E-2) | diff=+0.000000
+
+  Additional shared-trailing-decimal cells in Fig. 3b:
+    B694: raw_v=-7.2919999999999999E-2
+    B706: raw_v=21.07292
+    B707: raw_v=21.872920000000001
+    B709: raw_v=22.07292
+    B1048: raw_v=22.217790000000001
+    B1067: raw_v=0.21779000000000001
+    B1067 - B1048 = -22.000000
+
+====================================================================================
+3. OBSERVATION 2: Fig. 4e NEAR-INTEGER PULSE AMPLITUDES IN CHANNELS V3..V9
+   File: 41586_2026_10164_MOESM14_ESM.xlsx
+====================================================================================
+  Per-channel summary (Rows 3..23, n=21 timepoints per channel):
+    V1 (Col B): n_big(|V|>0.5)= 9, max|v-round(v)|=0.453076, P_unif=4.12e-01, reported_p2p=4.506689 (4.507), stripped_p2p=0.899331 (0.899)
+    V2 (Col C): n_big(|V|>0.5)= 4, max|v-round(v)|=0.497700, P_unif=9.82e-01, reported_p2p=3.522964 (3.523), stripped_p2p=0.871337 (0.871)
+    V3 (Col D): n_big(|V|>0.5)= 2, max|v-round(v)|=0.097517, P_unif=3.80e-02, reported_p2p=2.101762 (2.102), stripped_p2p=0.114194 (0.114)
+    V4 (Col E): n_big(|V|>0.5)= 6, max|v-round(v)|=0.077437, P_unif=1.38e-05, reported_p2p=14.091485 (14.091), stripped_p2p=0.195441 (0.195)
+    V5 (Col F): n_big(|V|>0.5)= 4, max|v-round(v)|=0.029237, P_unif=1.17e-05, reported_p2p=4.055085 (4.055), stripped_p2p=0.069371 (0.069)
+    V6 (Col G): n_big(|V|>0.5)= 3, max|v-round(v)|=0.041262, P_unif=5.62e-04, reported_p2p=7.044033 (7.044), stripped_p2p=0.127445 (0.127)
+    V7 (Col H): n_big(|V|>0.5)= 6, max|v-round(v)|=0.045656, P_unif=5.80e-07, reported_p2p=25.003597 (25.004), stripped_p2p=0.078468 (0.078)
+    V8 (Col I): n_big(|V|>0.5)= 5, max|v-round(v)|=0.030955, P_unif=9.09e-07, reported_p2p=13.039835 (13.040), stripped_p2p=0.079600 (0.080)
+    V9 (Col J): n_big(|V|>0.5)= 7, max|v-round(v)|=0.049660, P_unif=9.53e-08, reported_p2p=5.058796 (5.059), stripped_p2p=0.108680 (0.109)
+
+  Pooled V3..V9 pulses (N=33): max|v-round(v)|=0.097517, median|res|=0.012851, SD=0.033944
+  V3..V9 baseline (|V|<=0.5 mV, n=114): max|s|=0.109783, median|s|=0.020667, SD=0.035693
+  Exact uniform probability P(all 33 <= 0.097517) = 3.75e-24 | KS D=0.8148 (0.814824), p=2.07e-24
+  Two-sided Mann-Whitney U (|res_big| vs |baseline|): U=1582.0, p=0.1658
+  Adjacent channels V1..V2 (N=13): max|v-round(v)|=0.497700, KS D=0.2513, p=0.3276
+
+  Complete enumeration of all 33 pulses (|V|>0.5 mV) in V3..V9:
+    V3 D12: raw_v=-1.00424542185935 | nearest_int= -1 | residual=-0.004245
+    V3 D13: raw_v=1.09751692499148 | nearest_int= +1 | residual=+0.097517
+    V4 E9: raw_v=-7.0173904014511397 | nearest_int= -7 | residual=-0.017390
+    V4 E10: raw_v=-1.00396831766926 | nearest_int= -1 | residual=-0.003968
+    V4 E11: raw_v=-1.0051741527693601 | nearest_int= -1 | residual=-0.005174
+    V4 E13: raw_v=5.0526187887560097 | nearest_int= +5 | residual=+0.052619
+    V4 E14: raw_v=7.0740941228070202 | nearest_int= +7 | residual=+0.074094
+    V4 E15: raw_v=2.0774365581554899 | nearest_int= +2 | residual=+0.077437
+    V5 F13: raw_v=-1.0258274958989899 | nearest_int= -1 | residual=-0.025827
+    V5 F14: raw_v=-2.0292372286034701 | nearest_int= -2 | residual=-0.029237
+    V5 F15: raw_v=2.0258481497849199 | nearest_int= +2 | residual=+0.025848
+    V5 F16: raw_v=1.00590249353086 | nearest_int= +1 | residual=+0.005902
+    V6 G10: raw_v=-4.0301104068124802 | nearest_int= -4 | residual=-0.030110
+    V6 G11: raw_v=-3.0412618261718198 | nearest_int= -3 | residual=-0.041262
+    V6 G12: raw_v=3.0139229027827099 | nearest_int= +3 | residual=+0.013923
+    V7 H14: raw_v=-6.9941069302999104 | nearest_int= -7 | residual=+0.005893
+    V7 H15: raw_v=-8.0456559994627295 | nearest_int= -8 | residual=-0.045656
+    V7 H16: raw_v=-10.0010094490728 | nearest_int=-10 | residual=-0.001009
+    V7 H17: raw_v=4.0093465878355401 | nearest_int= +4 | residual=+0.009347
+    V7 H18: raw_v=15.0025874751727 | nearest_int=+15 | residual=+0.002587
+    V7 H19: raw_v=8.0066739196801997 | nearest_int= +8 | residual=+0.006674
+    V8 I11: raw_v=-1.00898196945997 | nearest_int= -1 | residual=-0.008982
+    V8 I12: raw_v=3.0049697677347198 | nearest_int= +3 | residual=+0.004970
+    V8 I13: raw_v=7.0088804913896503 | nearest_int= +7 | residual=+0.008880
+    V8 I14: raw_v=-2.0113897190142498 | nearest_int= -2 | residual=-0.011390
+    V8 I15: raw_v=-6.0309545535135296 | nearest_int= -6 | residual=-0.030955
+    V9 J9: raw_v=-1.01285057233594 | nearest_int= -1 | residual=-0.012851
+    V9 J10: raw_v=-1.0111531833860601 | nearest_int= -1 | residual=-0.011153
+    V9 J11: raw_v=-2.0496597353489898 | nearest_int= -2 | residual=-0.049660
+    V9 J12: raw_v=-1.02579409776435 | nearest_int= -1 | residual=-0.025794
+    V9 J14: raw_v=1.0280074331351201 | nearest_int= +1 | residual=+0.028007
+    V9 J15: raw_v=3.0091367551034498 | nearest_int= +3 | residual=+0.009137
+    V9 J16: raw_v=1.00848122897449 | nearest_int= +1 | residual=+0.008481
+
+====================================================================================
+4. OBSERVATION 3: Fig. 3e REPEATED TAIL SEGMENTS IN 10 uL/min AND 20 uL/min
+   File: 41586_2026_10164_MOESM13_ESM.xlsx
+====================================================================================
+  10 uL/min (Col E): n_full=1744 (end row 1746, t=149.51002 s), n_trunc=1685, self-matching segments=6
+    full_mean=21.979045 (SD=0.322809) | trunc_mean=21.978858 (SD=0.324676) | delta_mean=+0.000187 (+0.00019)
+    E1688:E1699 (len=12) == E979:E990 | raw_xml_exact=12/12 | start_v=22.421289999999999, end_v=22.265339999999998
+    E1700:E1711 (len=12) == E1282:E1293 | raw_xml_exact=12/12 | start_v=21.808779999999999, end_v=21.85417
+    E1712:E1723 (len=12) == E1601:E1612 | raw_xml_exact=12/12 | start_v=21.960159999999998, end_v=21.941189999999999
+    E1724:E1734 (len=11) == E994:E1004 | raw_xml_exact=11/11 | start_v=21.999500000000001, end_v=21.811019999999999
+    E1735:E1746 (len=12) == E1601:E1612 | raw_xml_exact=12/12 | start_v=21.960159999999998, end_v=21.941189999999999
+    E1735:E1746 (len=12) == E1712:E1723 | raw_xml_exact=12/12 | start_v=21.960159999999998, end_v=21.941189999999999
+  20 uL/min (Col H): n_full=1744 (end row 1746, t=149.51002 s), n_trunc=1734, self-matching segments=1
+    full_mean=26.708988 (SD=0.196582) | trunc_mean=26.710567 (SD=0.196042) | delta_mean=-0.001579 (-0.00158)
+    H1737:H1746 (len=10) == H1663:H1672 | raw_xml_exact=10/10 | start_v=26.44595, end_v=26.441890000000001
+
+====================================================================================
+5. OBSERVATION 4: Fig. 2j HISTOGRAM TOTALS & Fig. 2k SHARED-TAIL REPLICATES
+   File: 41586_2026_10164_MOESM12_ESM.xlsx
+====================================================================================
+  Fig. 2j frequency sums across all 6 histograms:
+    dv-Base (B2:B12): bins=11, sum=1.000001, deficit_from_1=-0.000001
+    dv-Middle (D2:D15): bins=14, sum=0.999981, deficit_from_1=+0.000019
+    dv-Apex (F2:F10): bins= 9, sum=0.901484, deficit_from_1=+0.098516
+    dt-Apex (B19:B32): bins=14, sum=0.998930, deficit_from_1=+0.001070
+    dt-Middle (D19:D31; header C18='dv (μm)-Middle'): bins=13, sum=1.000003, deficit_from_1=-0.000003
+    dt-Base (F19:F32; header E18='dv (μm)-Base'): bins=14, sum=0.999982, deficit_from_1=+0.000018
+
+  Fig. 2j raw OOXML <v> cells in dv-Apex (F4:F10) vs dt-Middle (D29:D31):
+    F4: raw_v=6.6669999999999993E-2 | x180=12.0006 | x3393=226.2113
+    F5: raw_v=0.27778000000000003 | x180=50.0004 | x3393=942.5075
+    F6: raw_v=0.33333000000000002 | x180=59.9994 | x3393=1130.9887
+    F7: raw_v=0.16667000000000001 | x180=30.0006 | x3393=565.5113
+    F8: raw_v=5.5559999999999998E-2 | x180=10.0008 | x3393=188.5151
+    F9: raw_v=8.8417300000000003E-4 | x180=0.1592 | x3393=3.0000
+    F10: raw_v=5.8944900000000003E-4 | x180=0.1061 | x3393=2.0000
+    D29: raw_v=8.8417300000000003E-4 | x180=0.1592 | x3393=3.0000
+    D30: raw_v=5.8944900000000003E-4 | x180=0.1061 | x3393=2.0000
+    D31: raw_v=5.8944900000000003E-4 | x180=0.1061 | x3393=2.0000
+    Exact XML equality F9 == D29: True
+    Exact XML equality F10 == D30 == D31: True
+    Row 18 headers: A18='dt (μm)-Apex', C18='dv (μm)-Middle', E18='dv (μm)-Base'
+
+  Fig. 2k Surface area (m2/g) Apex (D2:D5) vs Base (B2:B5):
+    D4 raw_v=2.5190700000000001 | D5 raw_v=2.4190700000000001 | D5 - D4 = -0.1000000000 (-0.10000)
+    Apex (n=4): mean=2.499942, SD=0.138076 | Base (n=4): mean=2.030028, SD=0.022918
+    Welch t-test (n=4 vs n=4): t=6.7148, p=0.00568
+    Welch t-test excluding D5 (n=3 vs n=4): Apex mean=2.526900, SD=0.155683, t=5.4836, p=0.02951
+
+====================================================================================
+ALL VERIFICATION CHECKS COMPLETED SUCCESSFULLY (EXIT 0).
+====================================================================================

@@ -1,0 +1,22 @@
+{
+  "case_id": "2026-science-ady4727",
+  "doi": "10.1126/science.ady4727",
+  "title": "Chronic low-dose exposure to chlorpyrifos reduces life span in a wild fish by accelerating aging",
+  "journal": "Science",
+  "pub_date": "2026-01-15",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Dryad (doi:10.5061/dryad.pc866t23m)",
+  "repository_url": "https://datadryad.org/stash/dataset/doi:10.5061/dryad.pc866t23m",
+  "files": [
+    {
+      "filename": "ady4727_Data_2.xlsx",
+      "archive_member": "ady4727_Data.xlsx",
+      "sha256": "6ec1ffbdd8b06e308a20e6f5fa03682209aa844739b1bf1fe4c2c2fd82f4be18",
+      "bytes": 398957,
+      "source_url": "https://datadryad.org/api/v2/versions/418136/download",
+      "license": "CC0-1.0"
+    }
+  ]
+}

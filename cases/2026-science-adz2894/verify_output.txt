@@ -1,0 +1,109 @@
+============================================================================
+DATASET PROVENANCE & CSV INVENTORY
+============================================================================
+DOI      : 10.1126/science.adz2894
+Source   : Dryad (10.5061/dryad.b8gtht7qt)
+Filename : Data_S1_2.csv
+  Bytes  : 10229
+  SHA-256: b694486b64b9b12542f0c18db437e70bbe46960ec92bd99a25d6c1440ed62b0c
+  Layout : rows=502, cols=['beeID', 'colony', 'setting', 'exp', 'trial', 'choice'], empty_cells=0
+Filename : Data_S2.csv
+  Bytes  : 68874
+  SHA-256: 144a50065e2728f494367ca1d56c91babbc3ace259e757b933394837b1cbca42
+  Layout : rows=4040, cols=['beeID', 'colony', 'setting', 'testseq', 'trial', 'pattern', 'choice'], empty_cells=0
+Filename : Data_S3.csv
+  Bytes  : 7129
+  SHA-256: 7053b012ae3947e7e2d3e7154e5e24c552e028243b7da5c3726ca004ed440ce6
+  Layout : rows=246, cols=['d', 'setting', 'colony', 'behavior', 'duration'], empty_cells=0
+
+============================================================================
+OBSERVATION 1: Index-Adjacent Choice Agreement & Distance Decay (Data_S2.csv)
+============================================================================
+Training trials matrix: 20 subjects (beeID 1..20) x 200 numeric trials (4000 rows)
+Spearman(|beeID_i - beeID_j|, choice_agreement) across 190 pairs: rho=-0.7069, p=4.409e-30
+
+Agreement & Pearson r by index distance d = |i - j|:
+  d= 1 (n=19): mean_agree=0.7592 [0.620, 0.875] | mean_r=+0.5034 | r(1)^d=+0.5034
+  d= 2 (n=18): mean_agree=0.6894 [0.565, 0.775] | mean_r=+0.3360 | r(1)^d=+0.2534
+  d= 3 (n=17): mean_agree=0.6382 [0.505, 0.750] | mean_r=+0.2239 | r(1)^d=+0.1276
+  d= 4 (n=16): mean_agree=0.5981 [0.470, 0.695] | mean_r=+0.1397 | r(1)^d=+0.0642
+  d= 5 (n=15): mean_agree=0.5860 [0.510, 0.695] | mean_r=+0.1104 | r(1)^d=+0.0323
+  d= 6 (n=14): mean_agree=0.5668 [0.485, 0.650] | mean_r=+0.0685 | r(1)^d=+0.0163
+  d= 7 (n=13): mean_agree=0.5719 [0.475, 0.655] | mean_r=+0.0810 | r(1)^d=+0.0082
+  d= 8 (n=12): mean_agree=0.5533 [0.500, 0.600] | mean_r=+0.0557 | r(1)^d=+0.0041
+  d= 9 (n=11): mean_agree=0.5550 [0.500, 0.635] | mean_r=+0.0236 | r(1)^d=+0.0021
+  d=10 (n=10): mean_agree=0.5315 [0.490, 0.610] | mean_r=-0.0077 | r(1)^d=+0.0010
+
+All 19 adjacent subject pairs (beeID i vs beeID i+1):
+  b01-b02 (col1      ): agree=156/200 (0.780) | OR= 12.64, p=1.005e-15 | t1-60=43/60 (p=4.69e-04) | max_run=38 (t163..200)
+  b02-b03 (col1      ): agree=124/200 (0.620) | OR=  7.79, p=3.519e-05 | t1-60=30/60 (p=2.19e-01) | max_run= 8 (t34..41)
+  b03-b04 (col1      ): agree=132/200 (0.660) | OR=  6.02, p=8.651e-05 | t1-60=36/60 (p=3.70e-02) | max_run=24 (t141..164)
+  b04-b05 (col1      ): agree=165/200 (0.825) | OR= 30.58, p=2.276e-20 | t1-60=50/60 (p=1.17e-07) | max_run=18 (t10..27)
+  b05-b06 (col1      ): agree=155/200 (0.775) | OR=  9.61, p=1.333e-11 | t1-60=36/60 (p=1.95e-01) | max_run=27 (t174..200)
+  b06-b07 (col1      ): agree=153/200 (0.765) | OR=  8.80, p=2.614e-11 | t1-60=39/60 (p=3.68e-02) | max_run=25 (t176..200)
+  b07-b08 (col1      ): agree=174/200 (0.870) | OR= 42.41, p=2.853e-25 | t1-60=51/60 (p=1.59e-08) | max_run=27 (t174..200)
+  b08-b09 (col1      ): agree=149/200 (0.745) | OR=  7.50, p=7.449e-10 | t1-60=37/60 (p=1.07e-01) | max_run=21 (t171..191)
+  b09-b10 (col1      ): agree=153/200 (0.765) | OR=  9.92, p=6.095e-12 | t1-60=38/60 (p=5.76e-02) | max_run=21 (t160..180)
+  b10-b11 (COL1->COL2): agree=154/200 (0.770) | OR= 17.56, p=1.099e-16 | t1-60=51/60 (p=1.09e-08) | max_run=29 (t55..83)
+  b11-b12 (col2      ): agree=136/200 (0.680) | OR=  8.69, p=1.534e-09 | t1-60=39/60 (p=4.64e-04) | max_run=13 (t151..163)
+  b12-b13 (col2      ): agree=147/200 (0.735) | OR= 20.93, p=8.416e-15 | t1-60=44/60 (p=2.17e-04) | max_run=27 (t124..150)
+  b13-b14 (col2      ): agree=135/200 (0.675) | OR=  7.03, p=2.679e-08 | t1-60=52/60 (p=5.68e-09) | max_run=19 (t43..61)
+  b14-b15 (col2      ): agree=164/200 (0.820) | OR= 16.63, p=2.331e-13 | t1-60=40/60 (p=5.44e-03) | max_run=39 (t90..128)
+  b15-b16 (col2      ): agree=166/200 (0.830) | OR= 33.54, p=2.345e-17 | t1-60=37/60 (p=1.13e-02) | max_run=33 (t45..77)
+  b16-b17 (col2      ): agree=175/200 (0.875) | OR= 47.12, p=7.778e-26 | t1-60=51/60 (p=4.71e-08) | max_run=44 (t98..141)
+  b17-b18 (col2      ): agree=172/200 (0.860) | OR= 43.73, p=1.962e-25 | t1-60=54/60 (p=1.80e-10) | max_run=34 (t134..167)
+  b18-b19 (col2      ): agree=133/200 (0.665) | OR=  3.75, p=2.143e-05 | t1-60=45/60 (p=6.06e-06) | max_run=14 (t77..90)
+  b19-b20 (col2      ): agree=142/200 (0.710) | OR=  5.22, p=2.243e-07 | t1-60=47/60 (p=1.88e-07) | max_run=25 (t86..110)
+  Adjacent pairs with Fisher p < 1e-4 (t1..200): 19/19 | p < 0.01 (t1..60): 12/19
+
+Exact CSV row spans for two representative identical choice runs:
+  b10-b11 (Colony 1 -> Colony 2, t55..83, 29 trials): Data_S2.csv L1874..L1902 == L2076..L2104 | seq=00100011101011100010110101110
+  b16-b17 (Colony 2, t98..141, 44 trials): Data_S2.csv L3129..L3172 == L3331..L3374 | seq=00111110111000110010101111111111011101101011
+
+============================================================================
+OBSERVATION 2: Learning-Curve, Schedule, and Covariate Controls (Data_S2.csv)
+============================================================================
+Mantel permutation test (n=10000, seed=42):
+  Adjacent mean agreement: 0.7592 vs non-adjacent 0.5792 (diff=+0.1800)
+  Permutation null: mean=0.5972, sd=0.0184, max=0.6732, p=0.000100
+Exact trial-mean detrended residual correlation:
+  Adjacent mean r=+0.3959 vs non-adjacent mean r=-0.1019 | one-sided Mann-Whitney U=3193.0, p=2.690e-12
+Early trials (t=1..60, overall accuracy=0.5042): adjacent mean agreement=0.7193, mean r=+0.4784
+Stimulus 'pattern' column: 163/200 trials identical across all 20 bees (d=1 agreement=0.9553 vs d=10 agreement=0.9550)
+Covariate stratification of adjacent choice agreement:
+  colony : same=0.7586 (n=18), different=0.7700 (n=1)
+  setting: same=0.7564 (n=11), different=0.7631 (n=8)
+  testseq: same=0.7200 (n=3), different=0.7666 (n=16)
+
+============================================================================
+OBSERVATION 3: Effective Sample Size & Model Sensitivity (Data_S2.csv)
+============================================================================
+Mean pairwise correlation across all 190 pairs: r=+0.1336 -> implied N_eff=5.65/20
+Trial-mean variance inflation across 40-trial blocks:
+  Trials   1- 40: emp_var=0.02779 vs indep_exp=0.01148 | VIF=2.42x | N_eff=8.26/20
+  Trials  41- 80: emp_var=0.02511 vs indep_exp=0.01133 | VIF=2.22x | N_eff=9.03/20
+  Trials  81-120: emp_var=0.04100 vs indep_exp=0.01056 | VIF=3.88x | N_eff=5.15/20
+  Trials 121-160: emp_var=0.02225 vs indep_exp=0.00949 | VIF=2.34x | N_eff=8.53/20
+  Trials 161-200: emp_var=0.02217 vs indep_exp=0.00708 | VIF=3.13x | N_eff=6.39/20
+Logistic regression (all 20 bees, N=4000): slope=0.00838, SE=0.00060, z=13.94, p=0.000e+00
+  Spaced 5-bee subset [1, 5, 9, 13, 17]: slope=0.00821, SE=0.00118, z=6.94, p=3.850e-12
+  Spaced 5-bee subset [2, 6, 10, 14, 18]: slope=0.00936, SE=0.00120, z=7.79, p=6.661e-15
+  Spaced 5-bee subset [3, 7, 11, 15, 19]: slope=0.00516, SE=0.00121, z=4.27, p=1.981e-05
+  Spaced 5-bee subset [4, 8, 12, 16, 20]: slope=0.01090, SE=0.00124, z=8.76, p=0.000e+00
+Final 20-trial block (t181-200) vs 0.50: mean=0.8200, SD=0.1534
+  Standard (N=20):       SEM=0.0343, t=9.33, df=19.00, p=1.589e-08
+  N_eff-adj (N=5.65): SEM=0.0645, t=4.96, df=4.65, p=5.173e-03
+
+============================================================================
+OBSERVATION 4: Cross-File Count Comparison (Data_S1 vs Data_S3, beeID 21..40)
+============================================================================
+Subjects matching both landing count and CS+ count: 17/20
+  Discrepancy beeID 21: Data_S1 n=4 (CS+=4) vs Data_S3 n=7 (CS+=5)
+  Discrepancy beeID 27: Data_S1 n=15 (CS+=10) vs Data_S3 n=14 (CS+=9)
+  Discrepancy beeID 39: Data_S1 n=5 (CS+=3) vs Data_S3 n=5 (CS+=4)
+Totals across beeID 21..40: Data_S1=161 landings (108 CS+) vs Data_S3=163 landings (109 CS+)
+Group bee-level accuracy (n=20): Data_S1 mean=0.6790, SD=0.1452, t=5.514, p=2.5585e-05
+Group bee-level accuracy (n=20): Data_S3 mean=0.6736, SD=0.1273, t=6.098, p=7.3034e-06
+Data_S3 60-fps duration quantization: 246/246 rows within 0.05 frames (max err=0.0400 frames)
+
+ALL VERIFICATION CHECKS PASSED (exit 0).

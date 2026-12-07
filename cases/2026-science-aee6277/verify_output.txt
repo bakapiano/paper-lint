@@ -1,0 +1,64 @@
+============================================================================
+DATASET PROVENANCE & WORKBOOK INVENTORY
+============================================================================
+DOI      : 10.1126/science.aee6277
+Source   : Zenodo (10.5281/zenodo.19162997)
+Filename : Fig3D.xlsx
+  Bytes  : 38058
+  SHA-256: 18858c70879207ae535ce6eca16bfbf6b92ab19418cc27e121ee3ba72913a932
+  Layout : sheets=['Sheet1'], Sheet1 state=visible, max_row=1002, max_col=3, formulas=0
+Filename : Fig3E.xlsx
+  Bytes  : 41704
+  SHA-256: 26342ba0573c7cf6af0835197ac5951ff8de5ddb1a8a46f84065d5d88a8bf556
+  Layout : sheets=['Sheet1'], Sheet1 state=visible, max_row=1001, max_col=4, formulas=0
+
+============================================================================
+OBSERVATION 1: Piecewise Constant-Sum Reflection in Fig3D.xlsx (A2:C1002)
+============================================================================
+Headers Fig3D.xlsx: A1='Time(s)', B1='Conductance(μS)', C1='Δt'
+Data rows in Fig3D.xlsx (R2:R1002): 1001 total | 997 numeric Col C | 4 blank Col C
+Blank Col C reset rows: ['R208', 'R388', 'R672', 'R822']
+Contiguous constant-sum segments (Col B + Col C == C_seg): 42
+Segment constant range C_seg: min=8.000000000000, max=91.948287963867
+Max |(Col B + Col C) - C_seg| across all 997 points: 1.137e-13
+Within-segment Pearson r(Col B, Col C) (n=40 segments with >=3 pts): min=-1.000000000000000, max=-1.000000000000000
+Linear drift slope across 40 segments with >=10 pts: Col B negative=40/40 (mean=-50.2882 uS/s), Col C positive=40/40 (mean=+50.2882 uS/s)
+
+Selected segments (5 cycle-start exact integers + Segment 26 + last segment):
+  Seg  1 (R   2:R  24, n= 23): C_seg=24.000000000000 | slope_B=-22.4181 uS/s | slope_C=+22.4181 uS/s
+  Seg  9 (R 209:R 230, n= 22): C_seg=8.000000000000 | slope_B=-8.3351 uS/s | slope_C=+8.3351 uS/s
+  Seg 18 (R 389:R 410, n= 22): C_seg=10.000000000000 | slope_B=-9.2097 uS/s | slope_C=+9.2097 uS/s
+  Seg 26 (R 567:R 671, n=105): C_seg=74.373794555664 | slope_B=-36.4931 uS/s | slope_C=+36.4931 uS/s
+  Seg 27 (R 673:R 694, n= 22): C_seg=8.000000000000 | slope_B=-7.4317 uS/s | slope_C=+7.4317 uS/s
+  Seg 35 (R 823:R 844, n= 22): C_seg=10.000000000000 | slope_B=-13.4055 uS/s | slope_C=+13.4055 uS/s
+  Seg 42 (R 971:R1002, n= 32): C_seg=75.780876159668 | slope_B=-89.1153 uS/s | slope_C=+89.1153 uS/s
+
+============================================================================
+OBSERVATION 2: Cross-File Raw OOXML Match (Fig3D.xlsx -> Fig3E.xlsx)
+============================================================================
+Headers Fig3E.xlsx: A1='Times(s)', B1='Conductance(μS)', C1='Time(s)', D1='Fit Curve'
+Fig3E.xlsx!A2:A99 == Fig3D.xlsx!A568:A665 (raw <v> exact): 98/98
+Fig3E.xlsx!B2:B99 == Fig3D.xlsx!C568:C665 (raw <v> exact): 98/98
+Fig3E.xlsx!B2:B99 == Fig3D.xlsx!B568:B665 (raw <v> exact): 0/98
+
+Representative raw OOXML <v> rows (Fig3D.xlsx Seg 26 slice vs Fig3E.xlsx):
+  Fig3D R568 -> Fig3E R 2: A=0.84924258802235097 | Fig3D!B=35.550651330706998 | Fig3D!C=38.823143224957001 | B+C=74.373794555664 | Fig3E!B=38.823143224957001
+  Fig3D R569 -> Fig3E R 3: A=0.85024258802235098 | Fig3D!B=35.301728432548003 | Fig3D!C=39.072066123116002 | B+C=74.373794555664 | Fig3E!B=39.072066123116002
+  Fig3D R570 -> Fig3E R 4: A=0.85124258802235098 | Fig3D!B=36.387305161798302 | Fig3D!C=37.986489393865703 | B+C=74.373794555664 | Fig3E!B=37.986489393865703
+  Fig3D R571 -> Fig3E R 5: A=0.85224258802235098 | Fig3D!B=35.354128385716997 | Fig3D!C=39.019666169947001 | B+C=74.373794555664 | Fig3E!B=39.019666169947001
+  Fig3D R665 -> Fig3E R99: A=0.94624258802235195 | Fig3D!B=31.270050542700499 | Fig3D!C=43.103744012963503 | B+C=74.373794555664 | Fig3E!B=43.103744012963503
+
+============================================================================
+OBSERVATION 3: Kinetic Curve-Fit Comparison on Slice R568:R665 (n=98)
+============================================================================
+Time span (n=98): t_start=0.8492 s, t_end=0.9462 s
+Segment 26 reflection constant C_seg26 = 74.373794555664
+Start -> End Conductance (Fig3D Col B): 35.5507 -> 31.2701 uS (delta=-4.2806 uS)
+Start -> End Conductance (Fig3E Col B = Fig3D Col C): 38.8231 -> 43.1037 uS (delta=+4.2806 uS)
+Original Fig3D Col B:  linear slope=-36.0350 uS/s | exp fit G_inf=31.6698 uS, A=+4.1698 uS, tau=0.03772 s
+Reflected Fig3E Col B: linear slope=+36.0350 uS/s | exp fit G_inf=42.7040 uS, A=-4.1698 uS, tau=0.03772 s
+Asymptote sum (G_inf_B + G_inf_C) = 74.3738 uS | difference (G_inf_C - G_inf_B) = +11.0343 uS
+Fig3E Col D ('Fit Curve', n=1000) vs Fig3E Col B (reflected): RMSE=0.6041 uS, R2=0.7584
+Fig3E Col D ('Fit Curve', n=1000) vs Fig3D Col B (original):  RMSE=8.3265 uS
+
+ALL VERIFICATION CHECKS PASSED (exit 0).

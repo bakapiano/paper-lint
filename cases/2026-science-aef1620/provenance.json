@@ -1,0 +1,35 @@
+{
+  "case_id": "2026-science-aef1620",
+  "doi": "10.1126/science.aef1620",
+  "title": "AI-guided design of efficient perovskite solar cells operationally stable at 100°C",
+  "journal": "Science",
+  "pub_date": "2026-05-14",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Zenodo (doi:10.5281/zenodo.18739088)",
+  "repository_url": "https://zenodo.org/records/18739088",
+  "files": [
+    {
+      "filename": "Fig4.xlsx",
+      "sha256": "9d9823c7f69c242d29f26982676a81ab4630478b1bd927e28967c2465ffec70f",
+      "bytes": 17445,
+      "source_url": "https://zenodo.org/api/records/18739088/files/Fig4.xlsx/content",
+      "license": "Zenodo open-access deposit (see record metadata)"
+    },
+    {
+      "filename": "FigS35.xlsx",
+      "sha256": "74781a39f2ed332639a3e49af83148aba5d5498847e622ad4246502c61085f08",
+      "bytes": 23125,
+      "source_url": "https://zenodo.org/api/records/18739088/files/FigS35.xlsx/content",
+      "license": "Zenodo open-access deposit (see record metadata)"
+    },
+    {
+      "filename": "FigS36.xlsx",
+      "sha256": "b0f092956cd66903f166ea4189592e48f507055ea0bc40d2a9df6becb16b5449",
+      "bytes": 8888,
+      "source_url": "https://zenodo.org/api/records/18739088/files/FigS36.xlsx/content",
+      "license": "Zenodo open-access deposit (see record metadata)"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK INVENTORY
+====================================================================================
+Article DOI : 10.1038/s41586-026-11123-0
+Journal     : Nature, Vol. 659, Issue 8139, pp. 177-185 (2026-09-16)
+
+File name   : 41586_2026_11123_MOESM5_ESM.xlsx
+File size   : 17484 bytes
+SHA-256     : 1f7310c4fb382d5a65e9f51329a1f426a664aff9417395d55b908242675a8b5f
+Sheets      : 5 (hidden=0, formulas=0)
+
+File name   : 41586_2026_11123_MOESM7_ESM.xlsx
+File size   : 39399 bytes
+SHA-256     : 7efaae185407aea818a8fd6e090bc763d4b9ea46f2b65d16c820cc3736e56b9c
+Sheets      : 24 (hidden=0, formulas=0)
+
+File name   : 41586_2026_11123_MOESM12_ESM.xlsx
+File size   : 17182 bytes
+SHA-256     : cbeb11aae2690e305f985d2ba7b85c6e2bd1682ba2af31112212cff58ff72932
+Sheets      : 8 (hidden=0, formulas=0)
+
+Total sheets across 3 cited workbooks: 37; total formula cells: 0
+
+====================================================================================
+2. OBSERVATION 1: Figure 4e WITHIN-COLUMN INTEGER-SHIFTED REPLICATES
+   File: 41586_2026_11123_MOESM7_ESM.xlsx | Sheet: Figure 4e
+====================================================================================
+  B7 (raw_v=22.960065728704599) <-> B9 (raw_v=20.960065728704599) | delta=-2.000000000000000 | d_lev=1 | shared_raw_xml_tail=15
+  B8 (raw_v=23.207205174966301) <-> B10 (raw_v=16.207205174966301) | delta=-7.000000000000000 | d_lev=2 | shared_raw_xml_tail=15
+  Adjacent Col-0 IgG (A7:A10) raw OOXML <v> strings:
+    A7: raw_v=0.76034718174327587 (clean=0.760347181743)
+    A8: raw_v=1.3151885328702626 (clean=1.31518853287)
+    A9: raw_v=1.0796330000000001 (clean=1.079633)
+    A10: raw_v=0.92624099999999998 (clean=0.926241)
+  Col-0 H3K27me3 (B7:B10, n=4): mean=20.8336, SD=3.2442
+  Col-0 H3K27me3 (B7:B8, n=2) : mean=23.0836, SD=0.1748
+  tpl tpr1 tpr4 H3K27me3 (D7:D10, n=4): mean=9.2071, SD=2.3707
+  Welch t-test (n=4 vs n=4): t=5.7871, p=0.001580
+  Welch t-test (n=2 vs n=4): t=11.6438, p=0.001231
+
+====================================================================================
+3. OBSERVATION 2: CROSS-FILE SHARED REPLICATES & INTEGER SHIFTS
+   Files: 41586_2026_11123_MOESM12_ESM.xlsx <-> 41586_2026_11123_MOESM7_ESM.xlsx
+====================================================================================
+  Exact verbatim shared replicate cells across the two workbooks:
+    [SARD1 H3K27me3] Extended Data Fig. 10a (A8, A9, B8, B9, C8, C9, D8, D9) <-> Figure 4u (B8, B9, F8, F9, D8, D9, H8, H9): 8/8 exact matches (raw_xml_exact=8/8, max|diff|=0.00e+00)
+    [SARD1 H3ac] Extended Data Fig. 10e (A6, A7, B6, B7, C6, C7, D6, D7) <-> Figure 4v (B8, B9, F8, F9, D8, D9, H8, H9): 8/8 exact matches (raw_xml_exact=8/8, max|diff|=0.00e+00)
+    [WRKY70 H3ac] Extended Data Fig. 10f (A8, A9, B8, C8, C9, D8) <-> Figure 4v (B15, B16, F15, D15, D16, H15): 6/6 exact matches (raw_xml_exact=6/6, max|diff|=0.00e+00)
+  Total exact shared replicate cells verified: 22
+
+  Four WRKY70 cell pairs differing by exact multiples of 10 with 5 identical decimal digits:
+    [WRKY70 npr4-4D H3K27me3] Extended Data Fig. 10b!D8=18.97464 (raw_v=18.974640000000001) <-> Figure 4u!H15=58.97464 (raw_v=58.974640000000001) | delta=+40.000000 | d_lev=1 | shared_dec_tail=5 | MOESM12_MAD_Mi=+0.440
+    [WRKY70 npr4-4D H3K27me3] Extended Data Fig. 10b!D9=22.10224 (raw_v=22.102239999999998) <-> Figure 4u!H16=42.10224 (raw_v=42.102240000000002) | delta=+20.000000 | d_lev=1 | shared_dec_tail=5 | MOESM12_MAD_Mi=+1.205
+    [WRKY70 Col-0 H3ac] Extended Data Fig. 10f!B9=97.28954 (raw_v=97.289540000000002) <-> Figure 4v!F16=77.28954 (raw_v=77.289540000000002) | delta=-20.000000 | d_lev=1 | shared_dec_tail=5 | MOESM12_MAD_Mi=+1.743
+    [WRKY70 npr4-4D H3ac] Extended Data Fig. 10f!D9=55.21997 (raw_v=55.219970000000004) <-> Figure 4v!H16=45.21997 (raw_v=45.219970000000004) | delta=-10.000000 | d_lev=1 | shared_dec_tail=5 | MOESM12_MAD_Mi=+1.083
+
+  Sensitivity comparison (Welch two-sample t-tests, Figure 4u/4v vs Extended Data Fig. 10b/10f values):
+    Figure 4u WRKY70 H3K27me3 (npr4-4D mock vs Col-0 mock):
+      Col-0 mock (F13:F16)          : mean=8.1405, SD=1.7132
+      Reported npr4-4D (H13:H16)    : mean=57.9247, SD=10.9643, Welch t=8.9723, p=0.002415
+      ED10b D8:D9 values            : mean=42.9247, SD=25.8814, Welch t=2.6821, p=0.074217
+      SD ratio (Reported / ED10b)   : 0.4236
+      ED10b D6:D9 MAD M_i           : [-0.909, -0.44, 0.44, 1.205]
+    Figure 4v WRKY70 H3ac (Col-0 mock vs npr4-4D mock):
+      Reported (F13:F16 vs H13:H16) : Col-0 mean=61.0003 (SD=18.0813), npr4-4D mean=32.1573 (SD=13.5060), Welch t=2.5560, p=0.046230
+      ED10f B9/D9 values            : Col-0 mean=66.0003 (SD=25.3796), npr4-4D mean=34.6573 (SD=17.1609), Welch t=2.0461, p=0.093239
+      SD ratios (Reported / ED10f)  : Col-0=0.7124, npr4-4D=0.7870
+    Figure 4v WRKY70 H3ac (Col-0 SA G13:G16 vs Col-0 mock):
+      Col-0 SA (G13:G16)            : mean=103.3188, SD=23.9665
+      Reported (G13:G16 vs F13:F16) : Welch t=2.8192, p=0.032892
+      ED10f B9 value                : Welch t=2.1381, p=0.076495
+      ED10f B6:B9 MAD M_i           : [-0.362, 0.362, -0.987, 1.743]
+      ED10f D6:D9 MAD M_i           : [-0.298, 0.298, -1.051, 1.083]
+
+====================================================================================
+4. OBSERVATION 3: WITHIN-ROW IgG/ChIP CORRESPONDENCES & CELL STORAGE TYPE
+====================================================================================
+  [MOESM7 :: Figure 4u] WRKY70 Col-0 SA IgG (C13) vs H3K27me3 (G13):
+    C13 raw_v=1.356479 (clean=1.356479) <-> G13 raw_v=2.3564790000000002 (clean=2.356479) | delta=+1.000000 | d_lev=1 | shared_dec_tail=6
+  [MOESM5 :: Figure 1g] IgG npr1-1+SA (D10) vs polII npr1-1+SA (J10):
+    D10 raw_v=0.658057 <-> J10 raw_v=0.658057 | raw_xml_exact=True | diff=0.00e+00
+  [MOESM7 :: Figure 4h] Cell storage type at A7 (Col-0 IgG):
+    A7 text='1.000000', xml_type='s'; numeric cells in A7:D10 = 15/16
+
+====================================================================================
+ALL VERIFICATION CHECKS COMPLETED SUCCESSFULLY (EXIT 0).
+====================================================================================

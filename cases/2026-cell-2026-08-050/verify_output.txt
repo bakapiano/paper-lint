@@ -1,0 +1,113 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK DIMENSIONS
+====================================================================================
+Article DOI : 10.1016/j.cell.2026.08.050
+PMID        : 42777705
+
+File name   : 1-s2.0-S0092867426010615-mmc3.xlsx
+File size   : 433631 bytes
+SHA-256     : 08c82b05bac2ec68640904e79ab6055e10586802004de5f1ead83827d45476df
+Sheets      : 10 (formulas=0)
+  - 'Figure 1': state=visible, max_row=1536, max_column=52, raw_cells=8681, formulas=0
+  - 'Figure 2': state=visible, max_row=99, max_column=101, raw_cells=2906, formulas=0
+  - 'Figure 3': state=visible, max_row=1363, max_column=71, raw_cells=12789, formulas=0
+  - 'Figure 4': state=visible, max_row=96, max_column=86, raw_cells=2597, formulas=0
+  - 'Figure 5': state=visible, max_row=18, max_column=8, raw_cells=72, formulas=0
+  - 'Figure S1': state=visible, max_row=593, max_column=18, raw_cells=1840, formulas=0
+  - 'Figure S2': state=visible, max_row=326, max_column=7, raw_cells=976, formulas=0
+  - 'Figure S3': state=visible, max_row=463, max_column=71, raw_cells=10077, formulas=0
+  - 'Figure S4': state=visible, max_row=12, max_column=26, raw_cells=177, formulas=0
+  - 'Figure S5': state=visible, max_row=463, max_column=17, raw_cells=2385, formulas=0
+
+File name   : 1-s2.0-S0092867426010615-mmc4.xlsx
+File size   : 19897 bytes
+SHA-256     : 59bd952cd1bb5966d6d22f09075443c1fccb7de264d9cc46724d414ed841ec76
+Sheets      : 1 (formulas=0)
+  - 'p vaule': state=visible, max_row=222, max_column=35, raw_cells=764, formulas=0
+
+====================================================================================
+2. OBSERVATION 1: IDENTICAL GC-MS CHROMATOGRAM IN Figure 3 (Panels E, I, and K)
+====================================================================================
+  Figure 3!O3:O455 (Panel E, 'E. roggenkampii') vs Figure 3!U3:U455 (Panel I, 'E. roggenkampii + 10mg Lys'):
+    raw XML <v> exact = 453/453, numeric exact = 453/453
+    Panel E / Panel I (+10mg Lys) peak at row 331: raw <v>='9269345' (9269345.0), RT='16.725919999999999' min
+    Panel I baseline 'E. roggenkampii' (S3:S455) peak at row 337: raw <v>='7448895' (7448895.0)
+  Figure 3!O3:O414 (Panel E) vs Figure 3!AL5:AL416 (Panel K, 'L-Lysine-12C6,14N2'):
+    raw XML <v> exact = 408/412 (O3:O410 == AL5:AL412), terminal diffs = 4
+    diff: Figure 3!O411='136252.29999999999' vs Figure 3!AL413='389326.1' (delta=+253073.8)
+    diff: Figure 3!O412='127153.3' vs Figure 3!AL414='364221.5' (delta=+237068.2)
+    diff: Figure 3!O413='123195.3' vs Figure 3!AL415='268919.59999999998' (delta=+145724.3)
+    diff: Figure 3!O414='123338.1' vs Figure 3!AL416='338842.9' (delta=+215504.8)
+
+====================================================================================
+3. OBSERVATION 2: IDENTICAL GC-MS CHROMATOGRAMS ACROSS Figure 1, Figure 3, AND Figure S3
+====================================================================================
+  Figure 1!AB410:AB638 ('G-eggs', Panel J) vs Figure S3!Q3:Q231 ('S-female', Panel D):
+    raw XML <v> exact = 229/229, numeric exact = 229/229, first='62008.89', last='71927.839999999997'
+  Figure 1!AF410:AF638 ('soil', Panel J) vs Figure S3!V3:V231 ('S-Germ-depleted pod foam', Panel D):
+    raw XML <v> exact = 229/229, numeric exact = 229/229, first='34997.49', last='41171.910000000003'
+  Figure 1!AF410:AF638 ('soil', Panel J) vs Figure S3!AO3:AO231 ('S-Germ-depleted pod foam', Panel M):
+    raw XML <v> exact = 229/229, numeric exact = 229/229, first='34997.49', last='41171.910000000003'
+  Figure 3!E3:E185 ('sterilized G-pod foams', Panel B) vs Figure S3!E94:E276 ('sterilized G-pod foams/UV', Panel B):
+    raw XML <v> exact = 183/183, numeric exact = 183/183, first='106688.6', last='24128.14'
+  Figure S3!E48:E276 ('sterilized G-pod foams/UV', Panel B) vs Figure S3!T3:T231 ('S-Germ-depleted female', Panel D):
+    raw XML <v> exact = 229/229, numeric exact = 229/229, first='43662.86', last='24128.14'
+  Figure S3!E48:E276 ('sterilized G-pod foams/UV', Panel B) vs Figure S3!AM3:AM231 ('S-Germ-depleted female', Panel M):
+    raw XML <v> exact = 229/229, numeric exact = 229/229, first='43662.86', last='24128.14'
+
+====================================================================================
+4. OBSERVATION 3: Figure 4 PANEL G SURVIVAL RATES ('10-6 246-TMP' vs '10-5 246-TMP')
+====================================================================================
+  Pairwise exact-cell matches across all 5 dose groups (78 cells per block = 6 reps x 13 timepoints):
+    sugar_water   vs 10-6_246-TMP : 16/78 (20.5%)
+    sugar_water   vs 10-5_246-TMP : 18/78 (23.1%)
+    sugar_water   vs 10-4_246-TMP : 12/78 (15.4%)
+    sugar_water   vs 10-3_246-TMP : 14/78 (17.9%)
+    10-6_246-TMP  vs 10-5_246-TMP : 55/78 (70.5%)
+    10-6_246-TMP  vs 10-4_246-TMP : 18/78 (23.1%)
+    10-6_246-TMP  vs 10-3_246-TMP : 15/78 (19.2%)
+    10-5_246-TMP  vs 10-4_246-TMP : 15/78 (19.2%)
+    10-5_246-TMP  vs 10-3_246-TMP : 18/78 (23.1%)
+    10-4_246-TMP  vs 10-3_246-TMP : 20/78 (25.6%)
+  Other dose-pair exact-match range: 15.4% to 25.6%
+  BK3:BP15 ('10-6') vs BQ3:BV15 ('10-5'): exact=55/78 (70.5%), differing=23/78
+    Replicate 1 (BK3:BK15 vs BQ3:BQ15): raw XML <v> exact = 4/13
+    Replicate 2 (BL3:BL15 vs BR3:BR15): raw XML <v> exact = 12/13
+    Replicate 3 (BM3:BM15 vs BS3:BS15): raw XML <v> exact = 6/13
+    Replicate 4 (BN3:BN15 vs BT3:BT15): raw XML <v> exact = 13/13
+    Replicate 5 (BO3:BO15 vs BU3:BU15): raw XML <v> exact = 13/13
+    Replicate 6 (BP3:BP15 vs BV3:BV15): raw XML <v> exact = 7/13
+  Differing cells direction: 10-5 < 10-6 in 21/23, 10-5 > 10-6 in 2/23, two-sided exact binomial p=6.60419e-05
+  24 h (row 15) survival mean +/- SD: 10-6=0.8833 +/- 0.0557 | 10-5=0.8433 +/- 0.0774
+
+====================================================================================
+5. OBSERVATION 4: Figure 1 PANEL O ('10-3 2,4,6-TMP') vs Figure 2 PANEL J ('WT')
+====================================================================================
+  Eggs preference (Figure 1!AZ4:AZ11 vs Figure 2!F92:F99): raw XML <v> exact = 8/8, numeric exact = 8/8
+  Egg-pod preference (Figure 1!AU4:AU11 vs Figure 2!A92:A99): raw XML <v> exact = 5/8, numeric exact = 5/8
+    Rep 1: Pods Fig1!AU4='1' vs Fig2!A92='1' | Eggs Fig1!AZ4='1' vs Fig2!F92='1'
+    Rep 2: Pods Fig1!AU5='1' vs Fig2!A93='1' | Eggs Fig1!AZ5='1' vs Fig2!F93='1'
+    Rep 3: Pods Fig1!AU6='0' vs Fig2!A94='0.33333000000000002' | Eggs Fig1!AZ6='0.5' vs Fig2!F94='0.5'
+    Rep 4: Pods Fig1!AU7='0' vs Fig2!A95='0' | Eggs Fig1!AZ7='6.9769999999999999E-2' vs Fig2!F95='6.9769999999999999E-2'
+    Rep 5: Pods Fig1!AU8='0.33333000000000002' vs Fig2!A96='0.33333000000000002' | Eggs Fig1!AZ8='0.26761000000000001' vs Fig2!F96='0.26761000000000001'
+    Rep 6: Pods Fig1!AU9='0.33333000000000002' vs Fig2!A97='0.2' | Eggs Fig1!AZ9='0.18643999999999999' vs Fig2!F97='0.18643999999999999'
+    Rep 7: Pods Fig1!AU10='0.33333000000000002' vs Fig2!A98='0.5' | Eggs Fig1!AZ10='0.46834999999999999' vs Fig2!F98='0.46834999999999999'
+    Rep 8: Pods Fig1!AU11='0.33333000000000002' vs Fig2!A99='0.33333000000000002' | Eggs Fig1!AZ11='0.26316000000000001' vs Fig2!F99='0.26316000000000001'
+    Pod diff: Figure 1!AU6='0' vs Figure 2!A94='0.33333000000000002' (delta=+0.33333)
+    Pod diff: Figure 1!AU9='0.33333000000000002' vs Figure 2!A97='0.2' (delta=-0.13333)
+    Pod diff: Figure 1!AU10='0.33333000000000002' vs Figure 2!A98='0.5' (delta=+0.16667)
+  Reported p-values in 1-s2.0-S0092867426010615-mmc4.xlsx ('p vaule'):
+    Figure 1 Panel O egg pods (10-3) [C37]: 'p=0.03054' | eggs (10-3) [C42]: 'p=0.01415'
+    Figure 2 Panel J egg pods (WT)   [G53]: 'p=0.0213' | eggs (WT)   [G58]: 'p=0.01415'
+  Egg pods mean +/- SD: Figure 1 (AU4:AU11)=0.41667 +/- 0.38832 | Figure 2 (A92:A99)=0.46250 +/- 0.36097 (delta=+0.04583)
+  One-sample Wilcoxon signed-rank vs 0: Figure 1 p=0.031250 | Figure 2 p=0.015625
+  WT vs LmOR36-/- (Figure 2!C92:C99) two-sided Mann-Whitney U: Figure 1 p=0.07384 | Figure 2 p=0.03274
+  WT vs LmOR36-/- (Figure 2!C92:C99) two-sided Student t-test: Figure 1 p=0.04988 | Figure 2 p=0.02860
+
+====================================================================================
+6. OBSERVATION 5: IDENTICAL 19-TIMEPOINT COLUMN IN Figure 4 PANEL B ('Solitarious-eggs (%)')
+====================================================================================
+  Figure 4!N3:N21 (Replicate 1) vs Figure 4!S3:S21 (Replicate 6): raw XML <v> exact = 19/19, numeric exact = 19/19
+  Shared 19-point sequence: ['100', '100', '100', '90', '90', '90', '80', '80', '80', '80', '80', '80', '80', '60', '60', '60', '60', '60', '60']
+
+VERIFICATION COMPLETED SUCCESSFULLY (EXIT 0).

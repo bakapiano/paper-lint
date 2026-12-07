@@ -1,0 +1,19 @@
+# Raw publisher spreadsheets, archives, and PDFs (never commit third-party source data)
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.zip
+*.pdf
+
+# Python & local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env*
+
+# Local download staging directories
+downloads/
+source_data/

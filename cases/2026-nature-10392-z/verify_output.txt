@@ -1,0 +1,110 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK INVENTORY
+====================================================================================
+Article DOI : 10.1038/s41586-026-10392-z
+Source Data : Source Data Fig. 3
+File name   : 41586_2026_10392_MOESM8_ESM.xlsx
+File size   : 2680396 bytes
+SHA-256     : bc26c21f2a1e0f9f08bc58951176364beb4c551ad32e3b3bc833087e70ddb759
+Sheets      : 6
+  - 'Fig. 3f': state=visible, max_row=1046, max_column=7, raw_cells=7321, formulas=0
+  - 'Fig. 3g': state=visible, max_row=44, max_column=5, raw_cells=196, formulas=0
+  - 'Fig. 3h': state=visible, max_row=38, max_column=4, raw_cells=150, formulas=0
+  - 'Fig. 3i': state=visible, max_row=43, max_column=2, raw_cells=86, formulas=0
+  - 'Fig. 3j': state=visible, max_row=117267, max_column=3, raw_cells=290100, formulas=0
+  - 'Fig. 3k': state=visible, max_row=23, max_column=7, raw_cells=42, formulas=0
+Total formula cells across all sheets: 0
+
+====================================================================================
+2. WORKSHEET 'Fig. 3j' STRUCTURE & RAW OOXML <v> SAMPLES
+====================================================================================
+Headers: Row 1 = ('Time', 'L/L0', 'L/L0') | Row 2 = ('min', None, None) | Row 3 = (None, 'Assembled', 'Spin-coated')
+Assembled   (Col B, B4:B117267): n=117264, t=0.00 to 19543.83 min (325.73 h), 5-dp grid max_err=1.455e-11
+Spin-coated (Col C, C4:C55569): n=55566, t=0.00 to 9260.83 min (154.35 h), 4-dp grid max_err=1.819e-12
+
+Representative raw OOXML <v> entries (endpoints and prominent aligned peak at Row 20130):
+  Row      4: A4='0' | B4='1.0029300000000001' (ra=edge) | C4='1.0025999999999999' (rs=edge)
+  Row      5: A5='0.17' | B5='1.0046299999999999' (ra=edge) | C5='1.0024999999999999' (rs=edge)
+  Row      6: A6='0.33' | B6='1.00484' (ra=edge) | C6='1.0028999999999999' (rs=edge)
+  Row  20128: A20128='3354' | B20128='0.80637999999999999' (ra=+0.01004) | C20128='0.67059999999999997' (rs=+0.00844)
+  Row  20129: A20129='3354.17' | B20129='0.80832000000000004' (ra=+0.01199) | C20129='0.67200000000000004' (rs=+0.00986)
+  Row  20130: A20130='3354.33' | B20130='0.80913000000000002' (ra=+0.01282) | C20130='0.67269999999999996' (rs=+0.01058)
+  Row  20131: A20131='3354.5' | B20131='0.80871999999999999' (ra=+0.01245) | C20131='0.67249999999999999' (rs=+0.01041)
+  Row  20132: A20132='3354.67' | B20132='0.80728' (ra=+0.01105) | C20132='0.67159999999999997' (rs=+0.00954)
+  Row  55568: A55568='9260.67' | B55568='0.57815000000000005' (ra=edge) | C55568='0.37280000000000002' (rs=edge)
+  Row  55569: A55569='9260.83' | B55569='0.57809999999999995' (ra=edge) | C55569='0.37540000000000001' (rs=edge)
+  Row 117267: A117267='19543.830000000002' | B117267='0.36005999999999999' (ra=edge) | C117267='<empty>' (rs=edge)
+
+====================================================================================
+3. OBSERVATION 1: ZERO-LAG HIGH-FREQUENCY CORRELATION & PEAK ALIGNMENT (B4:C55569)
+====================================================================================
+First-difference sample size: n=55565
+  Pearson r(diff(ya), diff(ys))    = 0.969564 (R^2=0.940054, p=0.00e+00)
+  Pearson r(diff(ln ya), diff(ys)) = 0.981336 (R^2=0.963021, p=0.00e+00)
+  Lag sweep of Pearson r(diff(ln ya), diff(ys)) across lags -2..+2:
+    lag=-2: r=0.644233
+    lag=-1: r=0.891843
+    lag=+0: r=0.981336
+    lag=+1: r=0.892124
+    lag=+2: r=0.644623
+  High-pass 101-pt MA residual r(ra, rs) (Rows 504:55069, n=54566): r=0.981506
+  Local peak alignment (n=2389 Assembled peaks with ra>0.002 in interior): exact lag-0 = 1647/2389 (68.9%), within <=1 step = 2286/2389 (95.7%)
+
+====================================================================================
+4. OBSERVATION 2: MULTIPLICATIVE VS ADDITIVE SCALING ACROSS 10 TIME WINDOWS
+====================================================================================
+  Window | Rows          | Mean ya  | Mean ys  | SD(ra)   | SD(ra)/ya | SD(rs)   | SD(rs)/ys | Slope(rs/ra) | Slope*ya
+  W01    |   504.. 5503 | 0.956671 | 0.923213 | 0.003606 | 0.003770  | 0.002473 | 0.002678  | 0.68014      | 0.65067
+  W02    |  5504..10503 | 0.901350 | 0.828930 | 0.003449 | 0.003827  | 0.002504 | 0.003021  | 0.72058      | 0.64949
+  W03    | 10504..15503 | 0.854691 | 0.752810 | 0.003420 | 0.004002  | 0.002636 | 0.003502  | 0.76521      | 0.65402
+  W04    | 15504..20503 | 0.812877 | 0.687488 | 0.003191 | 0.003926  | 0.002583 | 0.003757  | 0.80294      | 0.65269
+  W05    | 20504..25503 | 0.774507 | 0.630025 | 0.002908 | 0.003755  | 0.002474 | 0.003926  | 0.84446      | 0.65404
+  W06    | 25504..30503 | 0.739388 | 0.579243 | 0.002978 | 0.004028  | 0.002644 | 0.004565  | 0.88086      | 0.65130
+  W07    | 30504..35503 | 0.706507 | 0.533536 | 0.002913 | 0.004124  | 0.002720 | 0.005099  | 0.92698      | 0.65491
+  W08    | 35504..40503 | 0.676140 | 0.492703 | 0.002690 | 0.003979  | 0.002633 | 0.005344  | 0.97185      | 0.65711
+  W09    | 40504..45503 | 0.647481 | 0.455568 | 0.002568 | 0.003965  | 0.002618 | 0.005748  | 1.01291      | 0.65584
+  W10    | 45504..50503 | 0.620284 | 0.421569 | 0.002599 | 0.004190  | 0.002779 | 0.006591  | 1.06226      | 0.65890
+
+Summary across 10 windows (Rows 504:50503, 50,000 points):
+  Assembled   SD(ra)             : 0.002568 to 0.003606 (CV=0.1158), r with mean(ya) = +0.9788
+  Assembled   SD(ra)/ya          : 0.003755 to 0.004190 (CV=0.0342)
+  Spin-coated SD(rs)             : 0.002473 to 0.002779 (CV=0.0369)
+  Spin-coated SD(rs)/ys          : 0.002678 to 0.006591 (CV=0.2706, ratio max/min=2.46x), r with mean(ys) = -0.9664
+  Slope(rs/ra)                   : 0.68014 to 1.06226
+  Slope(rs/ra) * ya              : 0.64949 to 0.65890 (mean=0.65390, CV=0.00428)
+  Slope(rs/ra) * (ya/ys)         : 0.70479 to 1.56297 (CV=0.24612)
+
+====================================================================================
+5. OBSERVATION 3: SPECTRAL COHERENCE, ZERO-PHASE GAIN & FILTER RECONSTRUCTION
+====================================================================================
+Frequency-domain coherence between (ra/ma_a) and rs (Rows 1004:51003, n=50,000):
+  f=[0.02, 0.10] cyc/min: coherence=0.99998, gain=0.6991, phase=-0.00 deg
+  f=[0.10, 0.25] cyc/min: coherence=0.99997, gain=0.6944, phase=-0.01 deg
+  f=[0.25, 0.40] cyc/min: coherence=0.99984, gain=0.6792, phase=+0.00 deg
+  f=[0.40, 0.55] cyc/min: coherence=0.98642, gain=0.5792, phase=+0.01 deg
+  f=[0.55, 0.70] cyc/min: coherence=0.99159, gain=0.3679, phase=+0.01 deg
+
+Zero-phase filter reconstruction of diff(ys) from diff(ln ya):
+  Savitzky-Golay(13, 2) on ln(ya) -> diff(ys): r=0.997587 (R^2=0.995180)
+  Symmetric 11-tap FIR (lags -5..+5) on diff(ln ya) -> diff(ys): R^2=0.995914, residual_SD=0.000050 (4-dp diff quantization floor=0.000041)
+  11-tap FIR weights (lag -5..+5):
+    lag -5: -0.474646
+    lag -4: +0.835185
+    lag -3: -0.046094
+    lag -2: -0.554511
+    lag -1: +0.198310
+    lag +0: +0.757681
+    lag +1: +0.202132
+    lag +2: -0.575590
+    lag +3: -0.027202
+    lag +4: +0.834617
+    lag +5: -0.478290
+
+====================================================================================
+6. OBSERVATION 4: OPERATIONAL LIFETIME METRICS & STRETCHED-EXPONENTIAL FITS
+====================================================================================
+Assembled   (n=117264): T80=52.44 h, T50=201.31 h | stretched-exp tau=317.98 h, beta=0.8503
+Spin-coated (n=55566): T80=26.59 h, T50=101.28 h | stretched-exp tau=158.43 h, beta=0.8497
+Ratios / difference: T80_ratio=1.9725, T50_ratio=1.9876, tau_ratio=2.0071, abs_diff_beta=0.0006
+
+VERIFICATION COMPLETE: EXIT 0

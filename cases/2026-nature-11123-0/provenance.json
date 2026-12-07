@@ -1,0 +1,38 @@
+{
+  "case_id": "2026-nature-11123-0",
+  "doi": "10.1038/s41586-026-11123-0",
+  "title": "Mechanisms of transcriptional regulation by salicylic acid receptors",
+  "journal": "Nature",
+  "pub_date": "2026-09-16",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Nature (Springer Nature Electronic Supplementary Material)",
+  "repository_url": "https://www.nature.com/articles/s41586-026-11123-0",
+  "files": [
+    {
+      "filename": "41586_2026_11123_MOESM5_ESM.xlsx",
+      "label": "Source Data Fig. 1",
+      "sha256": "1f7310c4fb382d5a65e9f51329a1f426a664aff9417395d55b908242675a8b5f",
+      "bytes": 17484,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11123-0/MediaObjects/41586_2026_11123_MOESM5_ESM.xlsx",
+      "license": "Publisher-hosted Source Data (Springer Nature)"
+    },
+    {
+      "filename": "41586_2026_11123_MOESM7_ESM.xlsx",
+      "label": "Source Data Fig. 4",
+      "sha256": "7efaae185407aea818a8fd6e090bc763d4b9ea46f2b65d16c820cc3736e56b9c",
+      "bytes": 39399,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11123-0/MediaObjects/41586_2026_11123_MOESM7_ESM.xlsx",
+      "license": "Publisher-hosted Source Data (Springer Nature)"
+    },
+    {
+      "filename": "41586_2026_11123_MOESM12_ESM.xlsx",
+      "label": "Source Data Extended Data Fig. 10",
+      "sha256": "cbeb11aae2690e305f985d2ba7b85c6e2bd1682ba2af31112212cff58ff72932",
+      "bytes": 17182,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11123-0/MediaObjects/41586_2026_11123_MOESM12_ESM.xlsx",
+      "license": "Publisher-hosted Source Data (Springer Nature)"
+    }
+  ]
+}

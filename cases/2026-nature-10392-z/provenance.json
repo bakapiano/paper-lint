@@ -1,0 +1,21 @@
+{
+  "case_id": "2026-nature-10392-z",
+  "doi": "10.1038/s41586-026-10392-z",
+  "title": "Pixelated quantum-dot superlattice LEDs",
+  "journal": "Nature",
+  "pub_date": "2026-04-15",
+  "impact_grade": "C4",
+  "evidence_tier": "tier_1a",
+  "status": "Open Note",
+  "source_repository": "Nature Publisher Source Data (Springer Nature ESM)",
+  "repository_url": "https://www.nature.com/articles/s41586-026-10392-z",
+  "files": [
+    {
+      "filename": "41586_2026_10392_MOESM8_ESM.xlsx",
+      "sha256": "bc26c21f2a1e0f9f08bc58951176364beb4c551ad32e3b3bc833087e70ddb759",
+      "bytes": 2680396,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10392-z/MediaObjects/41586_2026_10392_MOESM8_ESM.xlsx",
+      "license": "Springer Nature Terms of Use (published Source Data)"
+    }
+  ]
+}

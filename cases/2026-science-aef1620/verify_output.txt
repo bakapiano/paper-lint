@@ -1,0 +1,99 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK DIMENSIONS
+====================================================================================
+Article DOI : 10.1126/science.aef1620
+Zenodo DOI  : 10.5281/zenodo.18739088
+
+File name   : Fig4.xlsx
+File size   : 17445 bytes
+SHA-256     : 9d9823c7f69c242d29f26982676a81ab4630478b1bd927e28967c2465ffec70f
+Sheets      : 3 (formulas=0)
+  - 'Fig. 4C': state=visible, max_row=67, max_column=4, raw_cells=268, formulas=0
+  - 'Fig. 4D': state=visible, max_row=102, max_column=4, raw_cells=408, formulas=0
+  - 'Fig. 4F': state=visible, max_row=5, max_column=7, raw_cells=35, formulas=0
+
+File name   : FigS35.xlsx
+File size   : 23125 bytes
+SHA-256     : 74781a39f2ed332639a3e49af83148aba5d5498847e622ad4246502c61085f08
+Sheets      : 3 (formulas=0)
+  - 'Fig. S35A': state=visible, max_row=102, max_column=4, raw_cells=408, formulas=0
+  - 'Fig. S35B': state=visible, max_row=102, max_column=4, raw_cells=408, formulas=0
+  - 'Fig. S35C': state=visible, max_row=102, max_column=4, raw_cells=408, formulas=0
+
+File name   : FigS36.xlsx
+File size   : 8888 bytes
+SHA-256     : b0f092956cd66903f166ea4189592e48f507055ea0bc40d2a9df6becb16b5449
+Sheets      : 1 (formulas=0)
+  - 'Fig. S36': state=visible, max_row=5, max_column=4, raw_cells=20, formulas=0
+
+====================================================================================
+2. OBSERVATION 1: IDENTICAL NON-UNIFORM Time (h) COLUMN ACROSS 4 TEMPERATURE SHEETS
+====================================================================================
+  Sample raw <v> timestamps in Fig. 4D!A2:A102: A2='0', A3='10.00177', A4='20.003550000000001', A5='30.00535', A102='1000.0870200000001'
+  Max deviation from linear spacing across 101 points: 0.05682 h
+  Fig. 4D!A2:A102 vs Fig. S35A!A2:A102: raw XML <v> exact=101/101, max_abs_diff=0.0 h
+  Fig. 4D!A2:A102 vs Fig. S35B!A2:A102: raw XML <v> exact=101/101, max_abs_diff=0.0 h
+  Fig. 4D!A2:A102 vs Fig. S35C!A2:A102: raw XML <v> exact=101/101, max_abs_diff=0.0 h
+
+====================================================================================
+3. OBSERVATION 2: HIGH-FREQUENCY FLUCTUATION CORRELATIONS ACROSS 3 STABILITY CURVES
+====================================================================================
+  Representative raw <v> values (initial & final rows):
+    Row   2 (t=0): Fig. 4D!C2='1' | Fig. S35A!C2='1' | Fig. S35A!D2='1'
+    Row   3 (t=10.00177): Fig. 4D!C3='0.99873999999999996' | Fig. S35A!C3='0.99997000000000003' | Fig. S35A!D3='1.01336'
+    Row   4 (t=20.003550000000001): Fig. 4D!C4='0.99797000000000002' | Fig. S35A!C4='0.99994000000000005' | Fig. S35A!D4='1.0103500000000001'
+    Row   5 (t=30.00535): Fig. 4D!C5='0.99717' | Fig. S35A!C5='0.99990000000000001' | Fig. S35A!D5='1.0078100000000001'
+    Row 101 (t=990.08519000000001): Fig. 4D!C101='0.97138000000000002' | Fig. S35A!C101='0.99768000000000001' | Fig. S35A!D101='0.81552999999999998'
+    Row 102 (t=1000.0870200000001): Fig. 4D!C102='0.97140000000000004' | Fig. S35A!C102='0.99766999999999995' | Fig. S35A!D102='0.81764000000000003'
+  Total relative drop from 1.0 to Row 102: Fig. S35A Cs8=0.233%, Fig. 4D Cs8=2.86%, Fig. S35A Cs12=18.24%
+  Initial step in Fig. S35A Cs12: D2='1' -> D3='1.01336' at t=10.00177 h
+
+  Pair: Fig. 4D!C2:C102 (Cs8, ~100C) vs Fig. S35A!C2:C102 (Cs8, ~30C) [lag 0, n=101]
+    1st-diff: Pearson r=0.881596 (p=1.01e-33), Spearman rho=0.859952 (p=2.20e-30)
+    2nd-diff: Pearson r=0.900822 (p=6.41e-37), Spearman rho=0.878488 (p=7.02e-33)
+    2nd-diff sign agreement: 76/87 (87.36%, exact binomial p=4.21e-13)
+    2nd-diff excl. top 5 spikes: Pearson r=0.863892 (p=3.79e-29)
+  Pair: Fig. S35A!C2:C101 (Cs8, ~30C) vs Fig. S35A!D3:D102 (Cs12, ~30C) [lag +1, n=100]
+    1st-diff: Pearson r=0.970688 (p=7.25e-62), Spearman rho=0.964667 (p=5.42e-58)
+    2nd-diff: Pearson r=0.968065 (p=1.75e-59), Spearman rho=0.957120 (p=1.88e-53)
+    2nd-diff sign agreement: 82/87 (94.25%, exact binomial p=5.08e-19)
+    2nd-diff excl. top 5 spikes: Pearson r=0.956479 (p=1.83e-50)
+  Pair: Fig. 4D!C2:C101 (Cs8, ~100C) vs Fig. S35A!D3:D102 (Cs12, ~30C) [lag +1, n=100]
+    1st-diff: Pearson r=0.871152 (p=1.00e-31), Spearman rho=0.871828 (p=7.91e-32)
+    2nd-diff: Pearson r=0.887458 (p=4.63e-34), Spearman rho=0.870451 (p=2.62e-31)
+    2nd-diff sign agreement: 84/97 (86.60%, exact binomial p=6.93e-14)
+    2nd-diff excl. top 5 spikes: Pearson r=0.848552 (p=6.82e-27)
+  Power-law fit: S35A_Cs12[i+1] = 1.011507 * S35A_Cs8[i]^92.5008 (RMSE=0.001819)
+  Inverse fit  : S35A_Cs8[i] = 0.999875 * S35A_Cs12[i+1]^0.010797 (RMSE=0.000022)
+
+  Same-run lag-0 comparison pairs (sibling columns within Fig. S35A and Fig. 4D):
+    Fig. S35A Cs4 vs Cs8 (lag 0)      : r_d1=-0.07564 (p=4.54e-01), r_d2=-0.20125 (p=4.58e-02)
+    Fig. S35A Cs4 vs Cs12 (lag 0)     : r_d1=+0.18857 (p=6.03e-02), r_d2=+0.14726 (p=1.46e-01)
+    Fig. S35A Cs8 vs Cs12 (lag 0)     : r_d1=-0.12417 (p=2.18e-01), r_d2=-0.55513 (p=2.48e-09)
+    Fig. 4D Cs4 vs Cs8 (lag 0)        : r_d1=-0.10045 (p=3.20e-01), r_d2=-0.07598 (p=4.55e-01)
+    Fig. 4D Cs8 vs Cs12 (lag 0)       : r_d1=+0.06555 (p=5.17e-01), r_d2=-0.02532 (p=8.04e-01)
+
+====================================================================================
+4. OBSERVATION 3: SAME-SHEET LAG-0 DIFFERENCE CORRELATIONS WITHIN Fig. S35C (~85 C)
+====================================================================================
+  Fig. S35C Cs4 (B2:B102) vs Cs8 (C2:C102): r_d1=-0.61470 (p=1.02e-11), r_d2=-0.60606 (p=2.99e-11)
+  Fig. S35C Cs4 (B2:B102) vs Cs12 (D2:D102): r_d1=+0.47535 (p=5.81e-07), r_d2=+0.61464 (p=1.31e-11)
+
+====================================================================================
+5. OBSERVATION 4: ARRHENIUS ACTIVATION ENERGY & ACCELERATION FACTOR SENSITIVITY
+====================================================================================
+  Fig. 4F raw <v> rows (A2:G5):
+    Row 2 (~29.85 C): 1/kBT=38.298749999999998, Cs4=9.3800000000000008 (+/-0.03), Cs8=13.05 (+/-0.02), Cs12=8.6199999999999992 (+/-0.02)
+    Row 3 (~64.85 C): 1/kBT=34.332909999999998, Cs4=8.3800000000000008 (+/-2.5000000000000001E-2), Cs8=11.56 (+/-0.05), Cs12=7.93 (+/-0.02)
+    Row 4 (~84.85 C): 1/kBT=32.414859999999997, Cs4=7.99 (+/-0.02), Cs8=10.79 (+/-0.02), Cs12=7.59 (+/-0.03)
+    Row 5 (~99.85 C): 1/kBT=31.111319999999999, Cs4=7.5 (+/-0.01), Cs8=10.67 (+/-0.02), Cs12=7.18 (+/-2.5000000000000001E-2)
+  Fig. S36 Row 5 (~100 C) reported ln(AF) values:
+    Cs4: ln(AF)=1.9046700000000001 (AF=6.72x) | Cs8: ln(AF)=2.49404 (AF=12.11x) | Cs12: ln(AF)=1.38717 (AF=4.00x)
+  Cs4 : 4-pt Ea=0.2537 eV (R2=0.9931, AF=6.19x) | excl. 30C (Row 2) Ea=0.2679 eV (R2=0.9696, AF=6.86x, delta_AF=+10.8%)
+  Cs8 : 4-pt Ea=0.3466 eV (R2=0.9828, AF=12.07x) | excl. 30C (Row 2) Ea=0.2856 eV (R2=0.9186, AF=7.79x, delta_AF=-35.5%)
+  Cs12: 4-pt Ea=0.1932 eV (R2=0.9861, AF=4.01x) | excl. 30C (Row 2) Ea=0.2286 eV (R2=0.9735, AF=5.17x, delta_AF=+29.0%)
+  Ea difference (Cs8 - Cs4): 4-pt=0.0929 eV -> excl. 30C=0.0177 eV
+  Ea difference (Cs8 - Cs12): 4-pt=0.1534 eV -> excl. 30C=0.0570 eV
+  Exponential-fit extrapolated T80 and -ln(k): Fig. S35A Cs8 (~30C): T80=104,225 h (-ln k=13.054) | Fig. 4D Cs8 (~100C): T80=9,503 h (-ln k=10.659) | Fig. S35A Cs12 (~30C): T80=1,122 h (-ln k=8.523)
+
+VERIFICATION COMPLETED SUCCESSFULLY (EXIT 0).

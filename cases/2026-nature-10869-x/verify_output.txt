@@ -1,0 +1,88 @@
+====================================================================================
+1. PUBLIC FILE PROVENANCE & WORKBOOK INVENTORY
+====================================================================================
+Article DOI : 10.1038/s41586-026-10869-x
+Source Data : Source Data Fig. 3
+File name   : 41586_2026_10869_MOESM6_ESM.xlsx
+File size   : 93358 bytes
+SHA-256     : ebf8386e5a269c0bc4184ed78d306b5ebeb475c45736e1c884756653def045ac
+Timestamps  : created=2026-05-23 02:52:20 UTC, modified=2026-07-25 10:14:34 UTC
+Sheets      : 3
+  - 'Fig.3d': state=visible, max_row=274, max_column=32, raw_cells=8178, formulas=0
+  - 'Fig.3e': state=visible, max_row=85, max_column=27, raw_cells=192, formulas=0
+  - 'Fig.3f': state=visible, max_row=564, max_column=11, raw_cells=3662, formulas=0
+Total formula cells across all sheets: 0
+
+====================================================================================
+2. OBSERVATION 1: TARGET BASELINE PRECISION VS CONTROL PRECISION ('Fig.3f')
+====================================================================================
+Headers: B1='Target', A2:E2=('Time (h)', 'Voc (V)', 'FF (%)', 'Jsc (mA cm^-2)', 'PCE (%)')
+         H1='Control', G2:K2=('Time (h)', 'Voc (V)', 'FF (%)', 'Jsc (mA cm^-2)', 'PCE (%)')
+Target  (A3:E564, n=562, t=0 to 1122 h):
+  5-dp grid max_err: Voc=0.000e+00, FF=9.313e-10, Jsc=2.328e-10
+  Integer GCD (value * 1e5): Voc=1, FF=1, Jsc=1
+  Rows exceeding 5 decimal places: Voc=0/562, FF=0/562
+  Baseline divisibility hits: (Voc*1e7)%104==0: 24/562, (FF*1e6)%11==0: 44/562, (Jsc/k_Jsc) on 5-dp grid: 0/562
+  Internal consistency max|PCE - Voc*FF*Jsc/100| = 0.000e+00
+
+====================================================================================
+3. OBSERVATION 2: COUPLED MULTI-FACTOR SCALING IN CONTROL BLOCK (H3:K170)
+====================================================================================
+Control (G3:K170, n=168, 672 numeric cells in H3:K170, t=0 to 334 h):
+  Rows exceeding 5 decimal places: Voc=158/168, FF=152/168
+  Internal consistency max|PCE - Voc*FF*Jsc/100| = 0.000e+00
+  Voc (H3:H170) / 1.04            -> 5-dp residual=1.455e-11 | (Voc*1e7)%104==0: 168/168 | reported GCD=104, unscaled GCD=1
+  FF  (I3:I170) / 1.10            -> 5-dp residual=9.313e-10 | (FF*1e6)%11==0: 168/168 | reported GCD=11, unscaled GCD=1
+  Jsc (J3:J170) / (1.27 / 1.144)  -> 5-dp residual=0.000e+00 | exact 5-dp match: 168/168 | k_Jsc=1.110139860140 | unscaled GCD=1
+  PCE (K3:K170) / PCE_unscaled    -> min=1.270000000000, max=1.270000000000 (exact factor 1.27)
+  Uniform-residue null log10 probabilities: Voc mod 104 = -338.86, FF mod 11 = -174.95, combined (Voc & FF) = -513.82
+
+====================================================================================
+4. OBSERVATION 3: REPRESENTATIVE RAW OOXML <v> STRINGS & UNSCALED PRE-IMAGES
+====================================================================================
+  Row   3 (t=  0 h):
+    H3 raw='1.319448' | H3/1.04 = 1.26870
+    I3 raw='82.846522000000007' | I3/1.10 = 75.31502
+    J3 raw='15.256019318181817' | J3/(1.27/1.144) = 13.74243
+    K3 raw='16.67661067607229' | K3/1.27 = 13.13119
+  Row   4 (t=  2 h):
+    H4 raw='1.3184496000000001' | H4/1.04 = 1.26774
+    I4 raw='82.837942000000012' | I4/1.10 = 75.30722
+    J4 raw='15.222182255244753' | J4/(1.27/1.144) = 13.71195
+    K4 raw='16.625309965424815' | K4/1.27 = 13.09080
+  Row   5 (t=  4 h):
+    H5 raw='1.3172952' | H5/1.04 = 1.26663
+    I5 raw='82.395786000000001' | I5/1.10 = 74.90526
+    J5 raw='15.188500611888109' | J5/(1.27/1.144) = 13.68161
+    K5 raw='16.485533769700105' | K5/1.27 = 12.98074
+  Row   6 (t=  6 h):
+    H6 raw='1.3160263999999999' | H6/1.04 = 1.26541
+    I6 raw='82.261905000000013' | I6/1.10 = 74.78355
+    J6 raw='15.198780506993005' | J6/(1.27/1.144) = 13.69087
+    K6 raw='16.454023272565056' | K6/1.27 = 12.95592
+  Row 169 (t=332 h):
+    H169 raw='1.3007591999999999' | H169/1.04 = 1.25073
+    I169 raw='74.877692999999994' | I169/1.10 = 68.07063
+    J169 raw='12.317545716783215' | J169/(1.27/1.144) = 11.09549
+    K169 raw='11.997024460047484' | K169/1.27 = 9.44648
+  Row 170 (t=334 h):
+    H170 raw='1.2996256000000002' | H170/1.04 = 1.24964
+    I170 raw='74.668043999999995' | I170/1.10 = 67.88004
+    J170 raw='12.305511800699298' | J170/(1.27/1.144) = 11.08465
+    K170 raw='11.941330361611563' | K170/1.27 = 9.40262
+
+====================================================================================
+5. OBSERVATION 4: COUNTERFACTUAL SUMMARY COMPARISON (UNSCALED VS REPORTED CONTROL)
+====================================================================================
+  Target initial PCE (E3, t=0 h)          : 19.27007% (raw E3='19.270074485603399')
+  Control t=0 h   Voc (V)                 : 1.26870 (unscaled) -> 1.319448 (reported), delta=+0.05075 V (+4.00%)
+  Control t=0 h   FF  (%)                 : 75.31502 (unscaled) -> 82.846522 (reported), delta=+7.53150% pts (+10.00%)
+  Control t=0 h   Jsc (mA cm^-2)          : 13.74243 (unscaled) -> 15.256019 (reported), delta=+1.51359 (+11.01%)
+  Control t=0 h   PCE (%)                 : 13.13119 (unscaled) -> 16.676611 (reported), delta=+3.54542% pts (+27.00%)
+  Control t=334 h PCE (%)                 : 9.40262 (unscaled) -> 11.941330 (reported), delta=+2.53871% pts (+27.00%)
+  Control mean PCE (0..334 h, %)          : 10.58489 (unscaled) -> 13.442807 (reported), delta=+2.85792% pts (+27.00%)
+  Initial PCE gap vs Target (t=0 h)       : 6.13888% pts (unscaled) -> 2.59346% pts (reported), delta=-3.54542% pts
+  Relative PCE retention (t=334 / t=0)    : 71.6053% (unscaled) vs 71.6053% (reported; delta=+0.0000%, invariant)
+  T80 (first t with PCE <= 80% of t=0)    : 142 h (unscaled) vs 142 h (reported; invariant)
+
+VERIFICATION COMPLETE: EXIT 0
