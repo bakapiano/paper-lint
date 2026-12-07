@@ -6,14 +6,28 @@
 *.zip
 *.pdf
 
-# Python & local environments
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
-.env*
-
-# Local download staging directories
+# Runtime data, local databases, and download staging directories
+data/
 downloads/
 source_data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+
+# Python, build artifacts, and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Local secrets and environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
